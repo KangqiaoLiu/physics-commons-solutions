@@ -1,0 +1,3 @@
+Official Lean checker: not run. No official verdict is available.
+The registered milestone concerns deterministic two-dimensional brickwork, whereas this contribution refutes the general regularly connected architecture conjecture.
+Local supplementary verification outputs are recorded in verification_output.txt and connectivity_output.txt.

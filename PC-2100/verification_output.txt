@@ -1,0 +1,5 @@
+{
+  "exact_assertion_groups": 234,
+  "qubit_depth_coefficient": 0.33903595255631885,
+  "qubit_gate_coefficient": 0.16951797627815943
+}
