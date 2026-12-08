@@ -1,0 +1,5 @@
+[LEAN_WORKSPACE]/Part5.lean:542:11: warning: `tendsto_finset_sum` has been deprecated: Use `tendsto_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  tendsto_finset_̵s̵S̲um
+'higherOrderSkinDistillation' depends on axioms: [propext, Classical.choice, Quot.sound]

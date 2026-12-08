@@ -6,3 +6,4 @@ Research materials and reproducible results contributed to [Physics Commons](htt
 - [PC-3403](PC-3403/): Sharp mean-infidelity sampling threshold and explicit finite-bin quantum feedback stability bounds.
 - [PC-1325](PC-1325/): A certified global lower bound within 1.064 percent of the BCC variance coefficient.
 - [PC-7037](PC-7037/): Exponential clustering does not imply locality of boundary Hamiltonians in injective PEPS.
+- [PC-2620](PC-2620/): A corner-localized decay branch with a unique slowest mode in an open Lindblad lattice (analytical proof and Lean formalization).

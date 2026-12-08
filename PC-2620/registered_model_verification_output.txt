@@ -1,0 +1,140 @@
+{
+  "exact_rational_constants": {
+    "horizontal_forward": "1/20",
+    "horizontal_backward": "1/80",
+    "uniform_population_gap": "17/40",
+    "uniform_covariance_gap": "9/80",
+    "chosen_delta": "1/5",
+    "corner_tail_constant": 32
+  },
+  "sizes": [
+    {
+      "N": 2,
+      "sites": 6,
+      "target_rate": 1.075,
+      "population_gap": 0.5249999999999999,
+      "target_occupation_weight": 0.1599999999999999,
+      "long_time_test_time": 800.0000000000002
+    },
+    {
+      "N": 3,
+      "sites": 15,
+      "target_rate": 1.0542893218813452,
+      "population_gap": 0.48357864376269033,
+      "target_occupation_weight": 0.036281179138322,
+      "long_time_test_time": 1131.370849898476
+    },
+    {
+      "N": 4,
+      "sites": 28,
+      "target_rate": 1.0440983005625053,
+      "population_gap": 0.4631966011250106,
+      "target_occupation_weight": 0.010827216484985679,
+      "long_time_test_time": 1600.0000000000002
+    },
+    {
+      "N": 5,
+      "sites": 45,
+      "target_rate": 1.0383974596215562,
+      "population_gap": 0.4517949192431123,
+      "target_occupation_weight": 0.00391389058497184,
+      "long_time_test_time": 2185.6406460551025
+    },
+    {
+      "N": 6,
+      "sites": 66,
+      "target_rate": 1.0349031132097581,
+      "population_gap": 0.4448062264195163,
+      "target_occupation_weight": 0.0016281410209066955,
+      "long_time_test_time": 2883.1003772877416
+    },
+    {
+      "N": 8,
+      "sites": 120,
+      "target_rate": 1.0310307379214092,
+      "population_gap": 0.4370614758428184,
+      "target_occupation_weight": 0.0003801171737469678,
+      "long_time_test_time": 4607.016386514907
+    },
+    {
+      "N": 16,
+      "sites": 496,
+      "target_rate": 1.0267026900316099,
+      "population_gap": 0.4284053800632197,
+      "target_occupation_weight": 8.875432143960263e-06,
+      "long_time_test_time": 15841.31116100824
+    },
+    {
+      "N": 32,
+      "sites": 2016,
+      "target_rate": 1.0254528077426914,
+      "population_gap": 0.42590561548538286,
+      "target_occupation_weight": 1.6868387532174814e-07,
+      "long_time_test_time": 59070.124114894345
+    },
+    {
+      "N": 64,
+      "sites": 8128,
+      "target_rate": 1.0251167773167673,
+      "population_gap": 0.4252335546335346,
+      "target_occupation_weight": 2.90151937404101e-09,
+      "long_time_test_time": 228532.76639845953
+    }
+  ],
+  "assertions": {
+    "horizontal_orthonormality": 9,
+    "horizontal_eigen_equation": 9,
+    "vertical_orthonormal_basis": 9,
+    "vertical_eigen_equation": 9,
+    "vertical_left_inverse": 9,
+    "vertical_right_inverse": 9,
+    "vertical_column_norms": 9,
+    "unique_slowest_mode": 9,
+    "population_gap": 9,
+    "covariance_gap": 9,
+    "positive_target_rate": 9,
+    "target_rate": 9,
+    "reciprocal_x_marginals": 9,
+    "reciprocal_bulk_y_marginals": 9,
+    "reciprocal_edge_y_tail": 140,
+    "physical_corner_tail": 10920,
+    "positive_target_overlap": 9,
+    "nonzero_target_overlap": 9,
+    "normalized_long_time_occupation": 9,
+    "Hamiltonian_Hermitian": 5,
+    "explicit_loss_drift": 5,
+    "loss_Gram_positive_lower_bound": 5,
+    "gauge_complex_symmetry": 5,
+    "full_inverse_VW": 5,
+    "full_inverse_WV": 5,
+    "full_eigen_equation": 5,
+    "vacuum_and_excitation_generator": 5,
+    "amplitude_against_matrix_exponential": 20,
+    "physical_trajectory_norm": 20,
+    "full_lindblad_derivative": 20,
+    "initial_amplitude": 5
+  },
+  "max_abs_residuals": {
+    "horizontal_orthonormality": 8.082491966130664e-15,
+    "horizontal_eigen_equation": 1.235990476633475e-16,
+    "vertical_orthonormal_basis": 5.904998712225051e-15,
+    "vertical_eigen_equation": 1.029037965949442e-14,
+    "vertical_left_inverse": 4.6915183066750464e-15,
+    "vertical_right_inverse": 6.550315881678558e-15,
+    "vertical_column_norms": 2.3314683517128287e-15,
+    "target_rate": 0.0,
+    "positive_target_overlap": 1.1102230246251565e-16,
+    "normalized_long_time_occupation": 4.440892098500626e-16,
+    "Hamiltonian_Hermitian": 0.0,
+    "explicit_loss_drift": 0.0,
+    "gauge_complex_symmetry": 0.0,
+    "full_inverse_VW": 5.590077973419247e-15,
+    "full_inverse_WV": 6.661338147750939e-16,
+    "full_eigen_equation": 4.440892098500626e-16,
+    "vacuum_and_excitation_generator": 0.0,
+    "amplitude_against_matrix_exponential": 2.2374544708311794e-16,
+    "full_lindblad_derivative": 4.440892098500626e-16,
+    "initial_amplitude": 2.220446049250313e-16
+  },
+  "verification": "Independent rational parameter checks and floating-point finite-size checks; not Lean verification."
+}

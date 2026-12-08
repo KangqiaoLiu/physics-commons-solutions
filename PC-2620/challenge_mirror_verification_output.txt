@@ -1,0 +1,56 @@
+{
+  "verifier": "stdlib-only direct mirror of registered mathematical obligations (not Lean kernel)",
+  "sizes_verified": [
+    {
+      "N": 2,
+      "sites": 6,
+      "err_vw": 3.3306690738754696e-16,
+      "err_wv": 3.3306690738754696e-16,
+      "err_kv": 4.440892098500626e-16,
+      "max_sym_err": 0.0,
+      "target_rate": 1.075,
+      "target_weight": 0.1599999999999999
+    },
+    {
+      "N": 3,
+      "sites": 15,
+      "err_vw": 5.551792708129603e-16,
+      "err_wv": 4.440892098500626e-16,
+      "err_kv": 3.3306690738754696e-16,
+      "max_sym_err": 0.0,
+      "target_rate": 1.0542893218813452,
+      "target_weight": 0.036281179138322
+    },
+    {
+      "N": 4,
+      "sites": 28,
+      "err_vw": 6.662783593823664e-16,
+      "err_wv": 4.442323353541905e-16,
+      "err_kv": 2.220446049250313e-16,
+      "max_sym_err": 0.0,
+      "target_rate": 1.0440983005625053,
+      "target_weight": 0.010827216484985679
+    },
+    {
+      "N": 5,
+      "sites": 45,
+      "err_vw": 1.956771156650265e-15,
+      "err_wv": 7.786188975506754e-16,
+      "err_kv": 3.3306690738754696e-16,
+      "max_sym_err": 0.0,
+      "target_rate": 1.0383974596215562,
+      "target_weight": 0.0039138905849718415
+    },
+    {
+      "N": 6,
+      "sites": 66,
+      "err_vw": 6.9046432287833e-15,
+      "err_wv": 1.221362818682053e-15,
+      "err_kv": 3.3422138886441676e-16,
+      "max_sym_err": 0.0,
+      "target_rate": 1.0349031132097581,
+      "target_weight": 0.0016281410209066955
+    }
+  ],
+  "all_assertions_passed": true
+}

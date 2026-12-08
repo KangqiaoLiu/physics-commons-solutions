@@ -1,0 +1,2 @@
+higherOrderSkinDistillation : ∃ M observedOrbital rx ry C q gap, M.DistillsCorner observedOrbital rx ry C q gap
+'higherOrderSkinDistillation' depends on axioms: [propext, Classical.choice, Quot.sound]

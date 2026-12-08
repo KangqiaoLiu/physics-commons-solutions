@@ -1,0 +1,15 @@
+{
+  "actual_lattice_N": 3,
+  "full_Fock_dimension": 512,
+  "traceless_one_particle_dyads_checked": 81,
+  "decay_rate_multiplicities": {
+    "2.6": 36,
+    "2.3": 36,
+    "2.0": 9
+  },
+  "max_full_generator_eigenoperator_residual": 4.305269141154499e-15,
+  "two_particle_wedge_modes_checked": 36,
+  "max_wedge_residual": 4.5193032509710784e-15,
+  "toy_full_Liouvillian_eigenvalues_checked": 64,
+  "max_complete_spectrum_error": 7.641891781286648e-14
+}

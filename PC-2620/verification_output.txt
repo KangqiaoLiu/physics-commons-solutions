@@ -1,0 +1,9 @@
+All checks passed.
+Maximum full-Fock adjoint discrepancy: 4.440892098500626e-16
+Maximum full master-equation discrepancy: 2.0816681711721685e-17
+N= 3: minimum corner weight 0.297441999; limiting corner fraction 0.390320062; relative bulk contribution at t=7: 0.003559317
+N= 5: minimum corner weight 0.138211404; limiting corner fraction 0.307279611; relative bulk contribution at t=7: 0.004089549
+N= 9: minimum corner weight 0.062361943; limiting corner fraction 0.275221886; relative bulk contribution at t=7: 0.005154262
+N=17: minimum corner weight 0.034056444; limiting corner fraction 0.270138006; relative bulk contribution at t=7: 0.005073545
+N=33: minimum corner weight 0.024924700; limiting corner fraction 0.270000108; relative bulk contribution at t=7: 0.005175603
+N=65: minimum corner weight 0.022290795; limiting corner fraction 0.270000000; relative bulk contribution at t=7: 0.005175603

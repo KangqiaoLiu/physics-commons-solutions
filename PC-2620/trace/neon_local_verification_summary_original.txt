@@ -1,0 +1,26 @@
+# Local Lean 4.35.0 Kernel Verification Record for PC-2620 (submission/Solution.lean)
+Date: 2026-12-08
+Toolchain: Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Mathlib commit: 56a005855ea17e0b0958f73ec801ae140b0a1679 (exact match to official PC-002620 lake-manifest.json)
+Submission file: submission/Solution.lean (161694 bytes, 3262 lines, limit 2,000,000 bytes)
+
+1. Static pre-screen (official check.py FORBIDDEN patterns):
+   - debug.skipKernelTC: 0 matches
+   - custom elaborators / macros: 0 matches
+   - import Challenge: 0 matches
+   - @[implemented_by] / @[extern]: 0 matches
+   - sorry / admit / native_decide: 0 matches
+   - PC002620 definitions diff vs official Challenge.lean: 0 substantive differences (verbatim match)
+
+2. Single-file compilation (lean -j 2 -o Solution.olean submission/Solution.lean):
+   SOLUTION_BUILD_EXIT=0
+
+3. Independent kernel checker (leanchecker Solution):
+   LEANCHECKER_EXIT=0
+
+4. Theorem type check and axiom audit (#check + #print axioms higherOrderSkinDistillation):
+   higherOrderSkinDistillation : ∃ M observedOrbital rx ry C q gap, M.DistillsCorner observedOrbital rx ry C q gap
+   'higherOrderSkinDistillation' depends on axioms: [propext, Classical.choice, Quot.sound]
+   TYPECHECK_EXIT=0
+
+Note: The official V1 Docker verifier (/opt/lean-env running `lake comparator`) was not executed inside Docker on this machine because Docker/bubblewrap is not running here; however, the exact Lean v4.35.0 compiler, independent `leanchecker`, and exact Mathlib commit (56a005855ea17e0b0958f73ec801ae140b0a1679) verified `submission/Solution.lean` cleanly with only the three permitted axioms `[propext, Classical.choice, Quot.sound]`.

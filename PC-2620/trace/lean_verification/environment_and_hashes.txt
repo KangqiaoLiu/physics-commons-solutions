@@ -1,0 +1,29 @@
+=== Timestamp ===
+2026-12-08T07:01:25Z
+=== Lean Version ===
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+=== Lake Version ===
+Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
+=== Mathlib Git Commit (lean-tur-local/.lake/packages/mathlib) ===
+56a005855ea17e0b0958f73ec801ae140b0a1679
+=== Official PC-002620 lake-manifest.json Mathlib Rev ===
+   "name": "mathlib",
+   "manifestFile": "lake-manifest.json",
+   "inherited": false,
+   "dir":
+   "[LEAN_PROJECT]/.lake/packages/mathlib",
+   "copy": false,
+=== SHA-256 and Byte/Line Count of Solution.lean ===
+895dcdb1093e2eaf6a8dc0277362afa31e75d33d89c5aa619d7c7f4c98ea7865  [LEAN_WORKSPACE]/Solution.lean
+895dcdb1093e2eaf6a8dc0277362afa31e75d33d89c5aa619d7c7f4c98ea7865  [FINAL_PACKAGE]/submission/Solution.lean
+    3262  168766 [LEAN_WORKSPACE]/Solution.lean
+    3262  168766 [FINAL_PACKAGE]/submission/Solution.lean
+    6524  337532 total
+=== SHA-256 of Solution.lean inside PC-2620_final_2026-12-08.zip ===
+895dcdb1093e2eaf6a8dc0277362afa31e75d33d89c5aa619d7c7f4c98ea7865  -
+=== Check Mathlib.olean & /opt/lean-env availability for official lake comparator ===
+ls: [LEAN_PROJECT]/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean: No such file or directory
+ls: /opt/lean-env: No such file or directory
+=== Check local Gemini session record accessibility ===
+ls: [GEMINI_WORKSPACE]/..: Operation not permitted
+total 0

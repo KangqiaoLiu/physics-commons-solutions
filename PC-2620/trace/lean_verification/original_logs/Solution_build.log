@@ -1,0 +1,712 @@
+[LEAN_WORKSPACE]/Solution.lean:640:14: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[LEAN_WORKSPACE]/Solution.lean:640:25: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[LEAN_WORKSPACE]/Solution.lean:644:16: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:644:28: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[LEAN_WORKSPACE]/Solution.lean:644:40: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:644:51: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[LEAN_WORKSPACE]/Solution.lean:647:16: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:647:28: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:647:40: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:647:51: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:650:14: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[LEAN_WORKSPACE]/Solution.lean:650:25: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[LEAN_WORKSPACE]/Solution.lean:654:16: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:654:28: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[LEAN_WORKSPACE]/Solution.lean:654:40: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:654:51: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[LEAN_WORKSPACE]/Solution.lean:657:16: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:657:28: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:657:40: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:657:51: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:661:21: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h0, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:665:31: warning: This simp argument is unused:
+  hor
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h0, h1, h2, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:668:33: warning: This simp argument is unused:
+  hor
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h0, h1, h2, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:670:33: warning: This simp argument is unused:
+  hnor
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h0, h1, h2, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:595:26: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+[LEAN_WORKSPACE]/Solution.lean:595:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+[LEAN_WORKSPACE]/Solution.lean:722:66: warning: This simp argument is unused:
+  hp0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hq0, ha, hy, hx]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:728:66: warning: This simp argument is unused:
+  hp1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hq1, ha, hy, hx]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:722:88: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+[LEAN_WORKSPACE]/Solution.lean:728:88: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+[LEAN_WORKSPACE]/Solution.lean:722:88: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+[LEAN_WORKSPACE]/Solution.lean:728:88: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+[LEAN_WORKSPACE]/Solution.lean:765:14: warning: This simp argument is unused:
+  hp0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hq0, ha, hy, hx, h1, h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:765:36: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp0, hq0, ha, hy, hx, h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:765:40: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp0, hq0, ha, hy, hx, h1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:770:16: warning: This simp argument is unused:
+  hp0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hq0, ha, hy, hx, hx1, h1, h2, h12]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:770:21: warning: This simp argument is unused:
+  hq0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp0, ha, hy, hx, hx1, h1, h2, h12]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:770:47: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp0, hq0, ha, hy, hx, hx1, h1, h12]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:775:18: warning: This simp argument is unused:
+  hp0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hq0, ha, hy, hx, hx1, hx2, h1, h1', h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:775:23: warning: This simp argument is unused:
+  hq0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp0, ha, hy, hx, hx1, hx2, h1, h1', h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:775:54: warning: This simp argument is unused:
+  h1'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp0, hq0, ha, hy, hx, hx1, hx2, h1, h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:775:59: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp0, hq0, ha, hy, hx, hx1, hx2, h1, h1']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:778:18: warning: This simp argument is unused:
+  hp0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hq0, ha, hy, hx, hx1, hx2, h1, h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:780:12: warning: This simp argument is unused:
+  hp0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hq0, ha, hy, h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:786:14: warning: This simp argument is unused:
+  hp0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hq1, ha, hx, hy0, h1, h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:786:19: warning: This simp argument is unused:
+  hq1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp0, ha, hx, hy0, h1, h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:786:37: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp0, hq1, ha, hx, hy0, h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:786:41: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp0, hq1, ha, hx, hy0, h1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:791:34: warning: This simp argument is unused:
+  hy0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp0, hq1, ha, hx, hy1, h1, h2, h2']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:791:44: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp0, hq1, ha, hx, hy0, hy1, h2, h2']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:791:48: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp0, hq1, ha, hx, hy0, hy1, h1, h2']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:791:52: warning: This simp argument is unused:
+  h2'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp0, hq1, ha, hx, hy0, hy1, h1, h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:802:14: warning: This simp argument is unused:
+  hp1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hq0, ha, hx, hy0, h1, h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:802:19: warning: This simp argument is unused:
+  hq0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp1, ha, hx, hy0, h1, h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:802:37: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp1, hq0, ha, hx, hy0, h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:802:41: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp1, hq0, ha, hx, hy0, h1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:807:34: warning: This simp argument is unused:
+  hy0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp1, hq0, ha, hx, hy1, h1, h2, h2']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:807:44: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp1, hq0, ha, hx, hy0, hy1, h2, h2']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:807:48: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp1, hq0, ha, hx, hy0, hy1, h1, h2']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:807:52: warning: This simp argument is unused:
+  h2'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp1, hq0, ha, hx, hy0, hy1, h1, h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:818:14: warning: This simp argument is unused:
+  hp1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hq1, ha, hy, hx, h1, h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:818:36: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp1, hq1, ha, hy, hx, h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:818:40: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp1, hq1, ha, hy, hx, h1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:823:16: warning: This simp argument is unused:
+  hp1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hq1, ha, hy, hx, hx1, h1, h2, h12]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:823:21: warning: This simp argument is unused:
+  hq1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp1, ha, hy, hx, hx1, h1, h2, h12]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:823:47: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp1, hq1, ha, hy, hx, hx1, h1, h12]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:828:18: warning: This simp argument is unused:
+  hp1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hq1, ha, hy, hx, hx1, hx2, h1, h1', h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:828:23: warning: This simp argument is unused:
+  hq1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp1, ha, hy, hx, hx1, hx2, h1, h1', h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:828:54: warning: This simp argument is unused:
+  h1'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp1, hq1, ha, hy, hx, hx1, hx2, h1, h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:828:59: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp1, hq1, ha, hy, hx, hx1, hx2, h1, h1']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:831:18: warning: This simp argument is unused:
+  hp1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hq1, ha, hy, hx, hx1, hx2, h1, h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:833:12: warning: This simp argument is unused:
+  hp1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hq1, ha, hy, h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:863:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[LEAN_WORKSPACE]/Solution.lean:863:20: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[LEAN_WORKSPACE]/Solution.lean:865:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[LEAN_WORKSPACE]/Solution.lean:865:26: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[LEAN_WORKSPACE]/Solution.lean:869:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:869:24: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:869:37: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[LEAN_WORKSPACE]/Solution.lean:869:49: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:869:60: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[LEAN_WORKSPACE]/Solution.lean:878:14: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:878:26: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[LEAN_WORKSPACE]/Solution.lean:878:38: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:878:49: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:878:61: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[LEAN_WORKSPACE]/Solution.lean:886:14: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:886:26: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:886:38: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:886:50: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:886:61: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:886:73: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:889:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:889:19: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:891:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[LEAN_WORKSPACE]/Solution.lean:891:21: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[LEAN_WORKSPACE]/Solution.lean:898:12: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[LEAN_WORKSPACE]/Solution.lean:898:23: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[LEAN_WORKSPACE]/Solution.lean:900:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:900:23: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:904:14: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[LEAN_WORKSPACE]/Solution.lean:904:25: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:904:38: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[LEAN_WORKSPACE]/Solution.lean:907:16: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:907:27: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[LEAN_WORKSPACE]/Solution.lean:907:38: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[LEAN_WORKSPACE]/Solution.lean:910:16: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:910:27: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:910:38: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:910:50: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:911:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:911:21: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:1084:23: warning: Variable name `hN` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hN
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+[LEAN_WORKSPACE]/Solution.lean:1609:14: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[LEAN_WORKSPACE]/Solution.lean:1586:16: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:1631:18: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:1633:16: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:1797:15: warning: This simp argument is unused:
+  hp0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [toV, hq0, h1, Fin.ext_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:1803:15: warning: This simp argument is unused:
+  hp1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [toV, hq1, h1, Fin.ext_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:1816:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[LEAN_WORKSPACE]/Solution.lean:1816:21: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[LEAN_WORKSPACE]/Solution.lean:1819:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[LEAN_WORKSPACE]/Solution.lean:1819:23: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[LEAN_WORKSPACE]/Solution.lean:1828:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:1828:23: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:1832:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:1832:21: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:1835:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[LEAN_WORKSPACE]/Solution.lean:1835:23: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[LEAN_WORKSPACE]/Solution.lean:1848:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:1848:23: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[LEAN_WORKSPACE]/Solution.lean:1839:19: warning: This simp argument is unused:
+  hp0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [toV, hq0, ha, KyMat, Fin.ext_iff, hyne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:1846:19: warning: This simp argument is unused:
+  hp1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [toV, hq1, ha, KyMat, Fin.ext_iff, hyne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:1901:12: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h2, heq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:1901:16: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h1, heq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:2029:10: warning: This simp argument is unused:
+  Nat.le_add_right
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [pow_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[LEAN_WORKSPACE]/Solution.lean:3176:11: warning: `tendsto_finset_sum` has been deprecated: Use `tendsto_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  tendsto_finset_̵s̵S̲um

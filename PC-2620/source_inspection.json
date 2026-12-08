@@ -1,0 +1,25 @@
+{
+  "utf8_bytes": 168766,
+  "lines": 3262,
+  "unicode_characters": 161694,
+  "official_definitions_exact_text_match": true,
+  "target_statement_exact_text_match": true,
+  "static_pattern_matches": {
+    "set_option debug.skipKernelTC": 0,
+    "custom elaborators/macros": 0,
+    "importing Challenge": 0,
+    "@[implemented_by]/@[extern]": 0,
+    "sorry": 0,
+    "admit": 0,
+    "native_decide": 0,
+    "axiom": 0
+  },
+  "official_checker_last_line": {
+    "valid": false,
+    "level": null,
+    "milestone": null,
+    "score": null,
+    "message": "Lean environment not found at /opt/lean-env"
+  },
+  "note": "Textual checks do not establish elaborated definition equality or kernel acceptance."
+}
