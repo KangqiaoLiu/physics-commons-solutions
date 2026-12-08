@@ -1,25 +1,17 @@
 # Verification status
 
-The registered V1 checker targets `higherOrderSkinDistillation`. Its required file is `submission/Solution.lean`, which contains 168,766 UTF-8 bytes and 3,262 lines.
+The registered V1 checker targets `higherOrderSkinDistillation`. The current `submission/Solution.lean` contains 168,279 UTF-8 bytes and 3,251 lines.
 
-## Local Lean record (8 December 2026)
+## Local official checker result (8 December 2026)
 
-The supplied local verification records document the following results for the single-file proof:
+```json
+{"valid": true, "level": "A", "milestone": "L4", "score": 1, "message": "accepted 1/1: ['higherOrderSkinDistillation']; time all:725s"}
+```
 
-| Check | Reported result |
-|---|---|
-| Lean version | 4.35.0 (`eb6cafb7290e8bd5f2937522d8d804f58f02bafc`) |
-| Mathlib commit | `56a005855ea17e0b0958f73ec801ae140b0a1679` |
-| Single-file compilation | `SOLUTION_BUILD_EXIT=0` |
-| `leanchecker Solution` | `LEANCHECKER_EXIT=0` |
-| Axiom audit | `[propext, Classical.choice, Quot.sound]` |
+The supplied BoBo run records a successful execution of the unchanged official Python checker and a separate successful Lake comparator run. Both returned exit code 0; the comparator prints `Lean default kernel accepts the solution` and `Your solution is okay!`. See `check_output.txt` and `trace/bobo_l4/`. The pinned environment uses Lean 4.35.0, Mathlib commit `56a005855ea17e0b0958f73ec801ae140b0a1679` and Physlib commit `4a0b4acf65e13854b5c99a167749d295f849c958`. The official sandbox adapter selected its native fallback inside the outer network-isolated wrapper because nested bubblewrap could not initialize networking on that host.
 
-The original single-file compilation log contains 137 warnings and no error diagnostics. The separately captured `leanchecker` and theorem type/axiom checks each returned exit code 0, with empty stderr. The latter prints the target type and the three permitted axioms. The redacted raw logs, commands and environment record are in [`trace/lean_verification/`](trace/lean_verification/README.md). The original compilation exit code is recorded in the supplied log README. The formalization agent reports source identity between the compiled file and its final archive; the submitted source was independently compared byte-for-byte with that archive. The local checks have not been rerun in the review environment.
+This is a local result, not a new verdict from Physics Commons Issue #334. The earlier server rejection remains the latest remote verdict pending a new official run. The checker level A denotes its own task-level field; the significance grade is assessed separately.
 
-## Independent source inspection and official checker attempt
+## Source correction and verification records
 
-The final Lean source was retained byte-for-byte. The registered definitions and target statement match the official source text; the official forbidden-pattern pre-screen and checks for proof placeholders, custom axioms and `native_decide` found no matches. The results are in `source_inspection.json`.
-
-The unmodified official `check.py` was executed with `submission` as its argument. Its output in `check_output.txt` reports that `/opt/lean-env` is unavailable in the review environment. No comparator verdict on the mathematical proof has yet been obtained. The official comparator will check the elaborated statement and definitions, permitted axioms, and kernel replay. If the sole target theorem passes, the registered checker assigns milestone L4 and score 1.
-
-The independent numerical results are documented in `README.md` and the corresponding verification outputs. The official task files are not redistributed.
+The final file differs from the original submission only by replacing twelve selective imports with `import Mathlib` and qualifying `gauge` in `S0_reciprocal_eq` as `PC002620.Lattice.gauge`. The original submitted mathematical definitions, witnesses, target theorem and proof are otherwise unchanged. The original import set selected a different implicit normed commutative ring instance in `VisibleInDensity`. The registered and repaired fully elaborated printouts supplied in the repair package are identical. The original rejection, the import-only compilation error, the successful repaired run and the separate comparator output are preserved in `trace/bobo_l4/`. Earlier Lean compiler and kernel records remain in `trace/lean_verification/`. The final file and logs were compared with the returned archive; Lean itself was not rerun in this review environment. The official task distribution is not included.

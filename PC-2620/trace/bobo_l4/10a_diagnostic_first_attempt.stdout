@@ -1,0 +1,79 @@
+diagnostic/Original.lean:189:0: error: Unexpected name `PC002620` after `end`: The current section is unnamed
+
+Hint: Delete the name `PC002620` to end the current unnamed scope; outer named scopes can then be closed using additional `end` command(s):
+  end ̵P̵C̵0̵0̵2̵6̵2̵0̵
+def PC002620.Modes.VisibleInDensity : {M : PC002620.Lattice} →
+  {N : Nat} → (S : PC002620.Modes M N) → (s : PC002620.Lattice.Site M N) → Prop :=
+fun {M : PC002620.Lattice} {N : Nat} (S : PC002620.Modes M N) (s : PC002620.Lattice.Site M N) =>
+  have ρ : (t : Real) → PC002620.Lattice.SectorMat M N := @PC002620.Modes.trajectory M N S s;
+  have vacuum : PC002620.Lattice.SectorMat M N :=
+    PC002620.Lattice.siteProjector M N (@Option.none.{0} (PC002620.Lattice.Site M N));
+  have weight : Real :=
+    @DFunLike.coe.{1, 1, 1}
+      (@MonoidWithZeroHom.{0, 0} Complex Real (@instMulZeroOneClassOfSemiring.{0} Complex Complex.instSemiring)
+        (@instMulZeroOneClassOfSemiring.{0} Real Real.semiring))
+      Complex (fun (x : Complex) => Real)
+      (@MonoidWithZeroHom.funLike.{0, 0} Complex Real (@instMulZeroOneClassOfSemiring.{0} Complex Complex.instSemiring)
+        (@instMulZeroOneClassOfSemiring.{0} Real Real.semiring))
+      Complex.normSq
+      (@HMul.hMul.{0, 0, 0} Complex Complex Complex (@instHMul.{0} Complex Complex.instMul)
+        (@PC002620.Modes.vectors M N S s (@PC002620.Modes.target M N S))
+        (@PC002620.Modes.inverse M N S (@PC002620.Modes.target M N S) s));
+  And
+    (@Eq.{1} (PC002620.Lattice.SectorMat M N)
+      (ρ (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      (PC002620.Lattice.siteProjector M N (@Option.some.{0} (PC002620.Lattice.Site M N) s)))
+    (And
+      (@Eq.{1} (PC002620.Lattice.SectorMat M N) (PC002620.Lattice.lindblad M N vacuum)
+        (@OfNat.ofNat.{0} (PC002620.Lattice.SectorMat M N) (nat_lit 0)
+          (@Zero.toOfNat0.{0} (PC002620.Lattice.SectorMat M N)
+            (@Matrix.zero.{0, 0, 0} (Option.{0} (PC002620.Lattice.Site M N)) (Option.{0} (PC002620.Lattice.Site M N))
+              Complex Complex.instZero))))
+      (And
+        (∀ (t : Real),
+          @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) t →
+            @LE.le.{0} Real Real.instLE (@PC002620.Lattice.totalMass M N (@PC002620.Modes.amplitude M N S s t))
+              (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))
+        (And
+          (∀ (t : Real),
+            @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) t →
+              ∀ (a b : Option.{0} (PC002620.Lattice.Site M N)),
+                @HasDerivAt.{0, 0} Real (@DenselyNormedField.toNontriviallyNormedField.{0} Real Real.denselyNormedField)
+                  Complex Complex.addCommGroup
+                  (@NormedSpace.toModule.{0, 0} Real Complex Real.normedField
+                    (@NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Complex
+                      (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Complex
+                        (@SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Complex
+                          (@NormedCommRing.toSeminormedCommRing.{0} Complex
+                            (@NormedField.toNormedCommRing.{0} Complex Complex.instNormedField)))))
+                    (@InnerProductSpace.toNormedSpace.{0, 0} Real Complex Real.instRCLike
+                      (@NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Complex
+                        (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Complex
+                          (@SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Complex
+                            (@NormedCommRing.toSeminormedCommRing.{0} Complex
+                              (@NormedField.toNormedCommRing.{0} Complex Complex.instNormedField)))))
+                      instInnerProductSpaceRealComplex))
+                  (@UniformSpace.toTopologicalSpace.{0} Complex
+                    (@PseudoMetricSpace.toUniformSpace.{0} Complex
+                      (@SeminormedRing.toPseudoMetricSpace.{0} Complex
+                        (@SeminormedCommRing.toSeminormedRing.{0} Complex
+                          (@NormedCommRing.toSeminormedCommRing.{0} Complex
+                            (@NormedField.toNormedCommRing.{0} Complex Complex.instNormedField))))))
+                  PC002620.Modes.VisibleInDensity._proof_1 (fun (time : Real) => ρ time a b)
+                  (PC002620.Lattice.lindblad M N (ρ t) a b) t)
+          (And
+            (@LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+              weight)
+            (@Filter.Tendsto.{0, 0} Real Real
+              (fun (t : Real) =>
+                @HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+                  (Real.exp
+                    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+                      (@PC002620.Modes.populationRate M N S (@PC002620.Modes.target M N S)) t))
+                  (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+                    (@PC002620.Lattice.occupation M N (ρ t) s) (@PC002620.Lattice.occupation M N vacuum s)))
+              (@Filter.atTop.{0} Real Real.instPreorder)
+              (@nhds.{0} Real
+                (@UniformSpace.toTopologicalSpace.{0} Real
+                  (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))
+                weight))))))

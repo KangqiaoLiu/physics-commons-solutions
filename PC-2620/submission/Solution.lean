@@ -1,15 +1,4 @@
-import Mathlib.Data.Matrix.Basic
-import Mathlib.Data.Matrix.Mul
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
-import Mathlib.Analysis.SpecialFunctions.ExpDeriv
-import Mathlib.Analysis.Calculus.Deriv.Basic
-import Mathlib.Analysis.Calculus.Deriv.Add
-import Mathlib.Analysis.Calculus.Deriv.Mul
-import Mathlib.Analysis.Calculus.Deriv.Comp
-import Mathlib.Analysis.Calculus.Deriv.Pow
-import Mathlib.Tactic
-import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-import Mathlib.Analysis.Calculus.Deriv.MeanValue
+import Mathlib
 
 -- =========================================================================
 -- Module: Base.lean
@@ -2107,7 +2096,7 @@ lemma Ymat_col_normSq_sum (N : ℕ) (hN : 2 ≤ N) (v : VSite N) :
 lemma S0_reciprocal_eq (N : ℕ) (hN : 2 ≤ N) (j p : M0.Site N) :
     (S0 N hN).reciprocalVector (1 / 2) 1 j p =
       (sineBasis N (toX p) (toX j) : ℂ) * Ymat N (toV p) (toV j) := by
-  unfold Modes.reciprocalVector S0 gauge
+  unfold Modes.reciprocalVector S0 PC002620.Lattice.gauge
   simp only [one_pow, mul_one, toX_val]
   have hne : (((1 / 2 : ℝ) : ℂ) ^ x p) ≠ 0 := pow_ne_zero _ (by norm_num)
   push_cast

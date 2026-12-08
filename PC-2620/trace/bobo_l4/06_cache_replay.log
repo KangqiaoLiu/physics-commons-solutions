@@ -1,0 +1,11 @@
++ cd [WORK]/pc2620_repair/lean-env/PhysLean
++ wc -l
++ find .lake -name '*.hash' '!' -size 16c
+8
++ lake build Mathlib Batteries Aesop Qq Plausible
+Build completed successfully (9050 jobs).
+++ find .lake -name '*.hash' '!' -size 16c
++ test -z ''
++ sed -i 's/^enableArtifactCache = true$/enableArtifactCache = false/' lakefile.toml
++ grep '^enableArtifactCache' lakefile.toml
+enableArtifactCache = false

@@ -1,0 +1,5 @@
+Source: https://github.com/OpenRSI-Foundation/physics-commons/issues/334#issuecomment-7510531148
+Commit: 1ca5a77ddcf1317fd3a4ac519df9292e68d87ced
+Official attempt 1; checked folder: submission/; 1 file.
+{"valid": false, "level": null, "milestone": null, "score": null}
+Checker message: accepted 0/1: []; time all:183s; rejected ['higherOrderSkinDistillation']; first rejection [higherOrderSkinDistillation]: error: Const does not match between challenge and target 'PC002620.Modes.VisibleInDensity'

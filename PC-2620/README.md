@@ -14,7 +14,7 @@ A complementary construction, `uniform_filling_construction.md`, gives a uniform
 
 ### Lean 4.35.0 formal proof verification
 
-`submission/Solution.lean` (168,766 bytes, 3,262 lines) is a self-contained Lean `v4.35.0` proof against Mathlib (`56a005855ea17e0b0958f73ec801ae140b0a1679`). The local verification records document successful compilation with Lean v4.35.0, a fresh `leanchecker` exit code of 0, and a fresh theorem type check and axiom audit with exit code 0 and dependencies `[propext, Classical.choice, Quot.sound]`. The redacted original compiler logs and fresh captures are provided in [`trace/lean_verification/`](trace/lean_verification/README.md). The official comparator has not yet been executed in its prescribed environment. See `CHECKER_STATUS.md`, `check_output.txt`, and `trace/lean_verification/README.md`.
+`submission/Solution.lean` (168,279 bytes, 3,251 lines) is a self-contained Lean 4.35.0 proof. The unchanged official checker passed locally with `valid=true`, `level=A`, `milestone=L4` and `score=1`. The separate Lake comparator accepted the proof with exit code 0. See [verification status](CHECKER_STATUS.md), `check_output.txt` and [reproduction records](trace/bobo_l4/COMMANDS.md). Official server re-verification on Issue #334 is pending.
 
 ### Independent numerical checks
 

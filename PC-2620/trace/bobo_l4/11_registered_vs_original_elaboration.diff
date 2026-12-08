@@ -1,0 +1,26 @@
+--- logs/10_VisibleInDensity_Registered.stdout	2026-12-08 17:34:37.053503023 +0900
++++ logs/10_VisibleInDensity_Original.stdout	2026-12-08 17:27:17.161936549 +0900
+@@ -41,20 +41,20 @@
+                       (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Complex
+                         (@SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Complex
+                           (@NormedCommRing.toSeminormedCommRing.{0} Complex
+-                            (@CommCStarAlgebra.toNormedCommRing.{0} Complex instCommCStarAlgebraComplex)))))
++                            (@NormedField.toNormedCommRing.{0} Complex Complex.instNormedField)))))
+                     (@InnerProductSpace.toNormedSpace.{0, 0} Real Complex Real.instRCLike
+                       (@NonUnitalSeminormedRing.toSeminormedAddCommGroup.{0} Complex
+                         (@NonUnitalSeminormedCommRing.toNonUnitalSeminormedRing.{0} Complex
+                           (@SeminormedCommRing.toNonUnitalSeminormedCommRing.{0} Complex
+                             (@NormedCommRing.toSeminormedCommRing.{0} Complex
+-                              (@CommCStarAlgebra.toNormedCommRing.{0} Complex instCommCStarAlgebraComplex)))))
++                              (@NormedField.toNormedCommRing.{0} Complex Complex.instNormedField)))))
+                       instInnerProductSpaceRealComplex))
+                   (@UniformSpace.toTopologicalSpace.{0} Complex
+                     (@PseudoMetricSpace.toUniformSpace.{0} Complex
+                       (@SeminormedRing.toPseudoMetricSpace.{0} Complex
+                         (@SeminormedCommRing.toSeminormedRing.{0} Complex
+                           (@NormedCommRing.toSeminormedCommRing.{0} Complex
+-                            (@CommCStarAlgebra.toNormedCommRing.{0} Complex instCommCStarAlgebraComplex))))))
++                            (@NormedField.toNormedCommRing.{0} Complex Complex.instNormedField))))))
+                   PC002620.Modes.VisibleInDensity._proof_1 (fun (time : Real) => ρ time a b)
+                   (PC002620.Lattice.lindblad M N (ρ t) a b) t)
+           (And

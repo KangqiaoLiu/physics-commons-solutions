@@ -1,0 +1,7 @@
+ec1aa34dd3b0e735df2a6ccd77278e3a860873a115d3d00d3c7587ecf9f7f61d  PC-2620_BoBo_handoff/official_task/tests/verifier/check.py
+77a43f43e0770be3cea5cd7a1b790779afde97be0fad8dfa95aeb683aa2b1958  PC-2620_BoBo_handoff/official_task/tests/verifier/lean/Challenge.lean
+91f3520d30951ab470b924694b012ff63854df8199a78457e89f6134d4cc0593  PC-2620_BoBo_handoff/official_task/environment/opb-bwrap
+91f3520d30951ab470b924694b012ff63854df8199a78457e89f6134d4cc0593  lean-env/bin/opb-bwrap
+87332c1e0382315186255468141d5d38de300959aeecd1c79b2583fee6d86d43  repaired/submission/Solution.lean
+Registered and repaired elaborated VisibleInDensity printouts matched (cmp exit 0).
+Installed native sandbox adapter matches original attachment byte for byte.

@@ -1,1 +1,1 @@
-{"valid": false, "level": null, "milestone": null, "score": null, "message": "Lean environment not found at /opt/lean-env"}
+{"valid": true, "level": "A", "milestone": "L4", "score": 1, "message": "accepted 1/1: ['higherOrderSkinDistillation']; time all:725s"}

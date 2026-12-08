@@ -43,4 +43,4 @@ The formal proof is organized around the following mathematical steps, with corr
 
 The supplied `submission/Solution.lean` defines the explicit lattice `Proof.M0`, the mode family `Proof.S0`, and establishes the target `higherOrderSkinDistillation` with the witnesses $(r_x,r_y,C,q,\delta)=(1/2,1,32,1/2,1/5)$. The proof uses `Proof.M0_localHermitian`, `Proof.M0_connectedNonreciprocal`, `Proof.M0_reciprocalDrift_isSymm`, `Proof.S0_diagonalizes`, `Proof.S0_boundaryBranch`, `Proof.S0_separatedRates` and `Proof.S0_visibleInDensity` to discharge the corresponding predicates.
 
-See `CHECKER_STATUS.md` for the reported Lean 4.35.0 local verification and the actual official-checker attempt. The official task distribution is not included.
+See `CHECKER_STATUS.md` for the successful local execution of the unchanged official checker and separate comparator. The official task distribution is not included.

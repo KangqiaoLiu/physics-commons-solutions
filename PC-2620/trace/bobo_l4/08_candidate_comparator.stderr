@@ -1,0 +1,7 @@
++ bash run_in_mount.sh /bin/bash -c 'cd "$1"; exec /usr/bin/env -i PATH=/opt/lean-env/elan/toolchains/leanprover--lean4---v4.35.0/bin:/opt/lean-env/bin:/usr/bin:/bin HOME="$1" TMPDIR="$1" ELAN_HOME=/opt/lean-env/elan LANG=C.UTF-8 LC_ALL=C.UTF-8 lake comparator "--config=$1/comparator_all.json"' bash [WORK]/pc2620_repair/comparator-work/candidate.deNloPf
+opb-bwrap: no sandbox here (not a Judge): the command runs unconfined
+opb-bwrap: no sandbox here (not a Judge): the command runs unconfined
+opb-bwrap: no sandbox here (not a Judge): the command runs unconfined
+opb-bwrap: no sandbox here (not a Judge): the command runs unconfined
+error: build failed
+error: Child exited with 1

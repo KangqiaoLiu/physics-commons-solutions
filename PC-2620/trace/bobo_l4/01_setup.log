@@ -1,0 +1,53 @@
++ sha256sum ../lean-pc2620-smoke/lean.tar.zst
+7289597a44543246c9227b8cae501767e095ce17f6d448b95fc4a8dc97268f6d  ../lean-pc2620-smoke/lean.tar.zst
++ sha256sum -c -
++ printf '%s  %s\n' 7289597a44543246c9227b8cae501767e095ce17f6d448b95fc4a8dc97268f6d ../lean-pc2620-smoke/lean.tar.zst
+../lean-pc2620-smoke/lean.tar.zst: OK
++ cd lean-env/PhysLean
++ git init -q
++ git remote add origin https://github.com/leanprover-community/physlib
++ git fetch -q --depth 1 origin 4a0b4acf65e13854b5c99a167749d295f849c958
++ git checkout -q FETCH_HEAD
++ git rev-parse HEAD
+4a0b4acf65e13854b5c99a167749d295f849c958
++ grep -q '"rev": "56a005855ea17e0b0958f73ec801ae140b0a1679"' lake-manifest.json
+++ realpath ../../../lean-pc2620-smoke/lean-4.35.0-linux/bin
++ export PATH=[WORK]/lean-pc2620-smoke/lean-4.35.0-linux/bin:[HOST_TOOL]:[HOST_TOOL]:[HOST_TOOL]:[HOST_TOOL]:[HOST_TOOL]:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:[HOME]/.local/bin:[HOST_TOOL]
++ PATH=[WORK]/lean-pc2620-smoke/lean-4.35.0-linux/bin:[HOST_TOOL]:[HOST_TOOL]:[HOST_TOOL]:[HOST_TOOL]:[HOST_TOOL]:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:[HOME]/.local/bin:[HOST_TOOL]
++ lean --version
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
++ lake --version
+Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
++ RAYON_NUM_THREADS=4
++ lake exe cache get Mathlib
+info: mathlib: materializing new dependency
+info: mathlib: fetching revision '56a005855ea17e0b0958f73ec801ae140b0a1679' from https://github.com/leanprover-community/mathlib4.git
+info: mathlib: checking out revision '56a005855ea17e0b0958f73ec801ae140b0a1679'
+info: plausible: materializing new dependency
+info: plausible: fetching revision 'dfa4f38190d07c37e315953e08b90fe2d95b3c24' from https://github.com/leanprover-community/plausible
+info: plausible: checking out revision 'dfa4f38190d07c37e315953e08b90fe2d95b3c24'
+info: LeanSearchClient: materializing new dependency
+info: LeanSearchClient: fetching revision 'd6b4c7be5be75ec4917c873ac50c756dc1436372' from https://github.com/leanprover-community/LeanSearchClient
+info: LeanSearchClient: checking out revision 'd6b4c7be5be75ec4917c873ac50c756dc1436372'
+✖ [1/5] Building Cache.Cli (349ms)
+trace: .> LEAN_PATH=[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/Cli/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/batteries/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/Qq/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/aesop/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/proofwidgets/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/importGraph/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/plausible/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/mathlib/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/build/lib/lean [WORK]/lean-pc2620-smoke/lean-4.35.0-linux/bin/lean [WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/mathlib/Cache/Cli.lean -o [WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Cli.olean -i [WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Cli.ilean -c [WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/mathlib/.lake/build/ir/Cache/Cli.c --setup [WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/mathlib/.lake/build/ir/Cache/Cli.setup.json --json
+error: failed to cache artifact: read-only file system (error code: 30)
+  file: [HOME]/.cache/lake
+✖ [2/5] Building Cache.Lean (373ms)
+trace: .> LEAN_PATH=[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/Cli/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/batteries/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/Qq/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/aesop/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/proofwidgets/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/importGraph/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/plausible/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/mathlib/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/build/lib/lean [WORK]/lean-pc2620-smoke/lean-4.35.0-linux/bin/lean [WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/mathlib/Cache/Lean.lean -o [WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Lean.olean -i [WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Lean.ilean -c [WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/mathlib/.lake/build/ir/Cache/Lean.c --setup [WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/mathlib/.lake/build/ir/Cache/Lean.setup.json --json
+error: failed to cache artifact: read-only file system (error code: 30)
+  file: [HOME]/.cache/lake
+✖ [8/42] Building Cache.Env (307ms)
+trace: .> LEAN_PATH=[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/Cli/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/batteries/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/Qq/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/aesop/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/proofwidgets/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/importGraph/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/plausible/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/mathlib/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/build/lib/lean [WORK]/lean-pc2620-smoke/lean-4.35.0-linux/bin/lean [WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/mathlib/Cache/Env.lean -o [WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Env.olean -i [WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Env.ilean -c [WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/mathlib/.lake/build/ir/Cache/Env.c --setup [WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/mathlib/.lake/build/ir/Cache/Env.setup.json --json
+error: failed to cache artifact: read-only file system (error code: 30)
+  file: [HOME]/.cache/lake
+✖ [14/42] Building Batteries.Tactic.OpenPrivate (779ms)
+trace: .> LEAN_PATH=[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/Cli/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/batteries/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/Qq/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/aesop/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/proofwidgets/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/importGraph/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/plausible/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/mathlib/.lake/build/lib/lean:[WORK]/pc2620_repair/lean-env/PhysLean/.lake/build/lib/lean [WORK]/lean-pc2620-smoke/lean-4.35.0-linux/bin/lean [WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/batteries/Batteries/Tactic/OpenPrivate.lean -o [WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/batteries/.lake/build/lib/lean/Batteries/Tactic/OpenPrivate.olean -i [WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/batteries/.lake/build/lib/lean/Batteries/Tactic/OpenPrivate.ilean -c [WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/batteries/.lake/build/ir/Batteries/Tactic/OpenPrivate.c --setup [WORK]/pc2620_repair/lean-env/PhysLean/.lake/packages/batteries/.lake/build/ir/Batteries/Tactic/OpenPrivate.setup.json --json
+error: failed to cache artifact: read-only file system (error code: 30)
+  file: [HOME]/.cache/lake
+Some required targets logged failures:
+- Cache.Cli
+- Cache.Lean
+- Cache.Env
+- Batteries.Tactic.OpenPrivate
+error: build failed

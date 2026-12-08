@@ -1,0 +1,9 @@
+mathlib: already being materialized
+LeanSearchClient: already being materialized
+plausible: already being materialized
+Qq: verified dce0ad79c486cb1fb504af04f953c3466b0c6db8; installed from shallow fetch
+Cli: verified c24fe6078c630e89b489bffe59b3e20ac30d12c8; installed from shallow fetch
+importGraph: verified a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93; installed from shallow fetch
+aesop: verified 4a174c490d8707121c4a9290800489f105d85e07; installed from shallow fetch
+batteries: verified 66e469188fe07963e5cf666c7d4433f45b8131c5; installed from shallow fetch
+proofwidgets: verified df72b022e558978a1c50264cfc4d7fec86fa8e04; installed from shallow fetch

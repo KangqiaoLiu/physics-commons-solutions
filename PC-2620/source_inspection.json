@@ -1,7 +1,7 @@
 {
-  "utf8_bytes": 168766,
-  "lines": 3262,
-  "unicode_characters": 161694,
+  "utf8_bytes": 168279,
+  "lines": 3251,
+  "unicode_characters": 161207,
   "official_definitions_exact_text_match": true,
   "target_statement_exact_text_match": true,
   "static_pattern_matches": {
@@ -15,11 +15,11 @@
     "axiom": 0
   },
   "official_checker_last_line": {
-    "valid": false,
-    "level": null,
-    "milestone": null,
-    "score": null,
-    "message": "Lean environment not found at /opt/lean-env"
+    "valid": true,
+    "level": "A",
+    "milestone": "L4",
+    "score": 1,
+    "message": "accepted 1/1: ['higherOrderSkinDistillation']; time all:725s"
   },
-  "note": "Textual checks do not establish elaborated definition equality or kernel acceptance."
+  "note": "Final source differs from inspected original only in imports and the qualified gauge name. Supplied local official-checker and comparator outputs accept the final proof. Server recheck pending."
 }
