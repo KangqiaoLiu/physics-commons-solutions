@@ -1,0 +1,15 @@
+Independent direct tensor contraction: all 512 spin configurations; exact ratio > 1.99; agrees with transfer calculation.
+Exhaustive bonds L=3, m=3, wired=False: 89 bonds, 0 short cuts
+Exhaustive bonds L=3, m=3, wired=True: 141 bonds, 0 short cuts
+Exhaustive bonds L=3, m=6, wired=False: 2882 bonds, 0 short cuts
+Exhaustive bonds L=3, m=6, wired=True: 4338 bonds, 0 short cuts
+Exhaustive bonds L=4, m=4, wired=False: 3111 bonds, 0 short cuts
+Exhaustive bonds L=4, m=4, wired=True: 5640 bonds, 0 short cuts
+Connected sets of size <=3, L=7, m=7, wired=False: 392 bonds, 14 short cuts
+Connected sets of size <=3, L=7, m=7, wired=True: 392 bonds, 7 short cuts
+Connected sets of size <=3, L=10, m=20, wired=False: 1730 bonds, 220 short cuts
+Connected sets of size <=3, L=10, m=20, wired=True: 1730 bonds, 210 short cuts
+Connected sets of size <=3, L=16, m=32, wired=False: 4496 bonds, 1712 short cuts
+Connected sets of size <=3, L=16, m=32, wired=True: 4496 bonds, 1616 short cuts
+Uniform constants: disconnection upper bound 0.000512000000262; mu=1.33704353068, C=724955350.399
+All independent checks passed.
