@@ -3,3 +3,5 @@
 Research materials and reproducible results contributed to [Physics Commons](https://openrsi.foundation/openrsi-physics/#home).
 
 - [PC-2100](PC-2100/): A regularly connected nearest-neighbor architecture with sharp quadratic anticoncentration size.
+- [PC-3403](PC-3403/): Sharp mean-infidelity sampling threshold and explicit finite-bin quantum feedback stability bounds.
+- [PC-1325](PC-1325/): A certified global lower bound within 1.064 percent of the BCC variance coefficient.

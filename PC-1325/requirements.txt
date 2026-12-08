@@ -1,0 +1,4 @@
+# Optional numerical search only; verify.py uses the Python standard library.
+numpy
+scipy
+sympy

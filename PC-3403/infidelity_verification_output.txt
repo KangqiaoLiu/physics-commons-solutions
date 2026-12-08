@@ -1,0 +1,33 @@
+{
+  "random_physical_initial_states": 1500,
+  "sharpness_limit_cases": 1500,
+  "max_bound_violation": 0.0,
+  "max_near_target_error": 6.488405617233184e-07,
+  "critical_gain": 0.5244044240850758,
+  "examples": [
+    {
+      "g": 0.2,
+      "critical_period": null,
+      "q_at_1": 0.36787944117144233,
+      "q_at_10": 0.1405947096264012
+    },
+    {
+      "g": 0.5244044240850758,
+      "critical_period": null,
+      "q_at_1": 0.36787944117144233,
+      "q_at_10": 0.9816000050982876
+    },
+    {
+      "g": 0.8,
+      "critical_period": 2.9646930687795106,
+      "q_at_1": 0.36787944117144233,
+      "q_at_10": 2.291942317835465
+    },
+    {
+      "g": 1.5,
+      "critical_period": 1.3830982173824964,
+      "q_at_1": 0.36787944117144233,
+      "q_at_10": 8.08107016907609
+    }
+  ]
+}

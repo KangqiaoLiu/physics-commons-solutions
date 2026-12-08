@@ -1,0 +1,124 @@
+Final reproduction on 2026-12-08
+Python 3.13.5
+
+$ OPENBLAS_NUM_THREADS=1 python -B verify.py
+{
+  "parameters": [
+    {
+      "gain": 0.2,
+      "nominal_rate": 1.4,
+      "a": 0.55,
+      "K": 0.205625,
+      "general_sufficient_period": 0.22243325989179713,
+      "explicit_qubit_sufficient_period": 17.02127659574468,
+      "global_bound_positive_root": 17.73556230973838,
+      "global_bound_half_rate_root": 2.781728068421993,
+      "analytic_one_step_obstruction": null,
+      "numerical_transverse_crossing": null
+    },
+    {
+      "gain": 0.8,
+      "nominal_rate": 1.6,
+      "a": 0.55,
+      "K": 1.075625,
+      "general_sufficient_period": 0.0035901696561089105,
+      "explicit_qubit_sufficient_period": 0.9296920395119117,
+      "global_bound_positive_root": 1.3852216729600175,
+      "global_bound_half_rate_root": 0.6097347292642967,
+      "analytic_one_step_obstruction": 3.066179915582234,
+      "numerical_transverse_crossing": 3.02992831840553
+    },
+    {
+      "gain": 1.5,
+      "nominal_rate": 1.6,
+      "a": 0.55,
+      "K": 3.0006250000000003,
+      "general_sufficient_period": 0.00013017053409112808,
+      "explicit_qubit_sufficient_period": 0.17774074845518292,
+      "global_bound_positive_root": 0.32708214736024016,
+      "global_bound_half_rate_root": 0.15962073447057243,
+      "analytic_one_step_obstruction": 1.3984237955233951,
+      "numerical_transverse_crossing": 1.396159472817773
+    }
+  ],
+  "global_cases": 56,
+  "local_cases": 60,
+  "max_global_refinement": 1.1102230246251565e-14,
+  "max_normalization_error": 6.661338147750939e-16,
+  "max_unconditional_error": 1.1102230246251565e-15,
+  "max_local_refinement": 3.8954178772542205e-11,
+  "max_local_error_at_1e_4": 7.318909135828333e-06
+}
+
+$ python -B verify_infidelity.py
+{
+  "random_physical_initial_states": 1500,
+  "sharpness_limit_cases": 1500,
+  "max_bound_violation": 0.0,
+  "max_near_target_error": 6.488405617233184e-07,
+  "critical_gain": 0.5244044240850758,
+  "examples": [
+    {
+      "g": 0.2,
+      "critical_period": null,
+      "q_at_1": 0.36787944117144233,
+      "q_at_10": 0.1405947096264012
+    },
+    {
+      "g": 0.5244044240850758,
+      "critical_period": null,
+      "q_at_1": 0.36787944117144233,
+      "q_at_10": 0.9816000050982876
+    },
+    {
+      "g": 0.8,
+      "critical_period": 2.9646930687795106,
+      "q_at_1": 0.36787944117144233,
+      "q_at_10": 2.291942317835465
+    },
+    {
+      "g": 1.5,
+      "critical_period": 1.3830982173824964,
+      "q_at_1": 0.36787944117144233,
+      "q_at_10": 8.08107016907609
+    }
+  ]
+}
+
+$ python -B verify_independent_stdlib.py
+{
+  "verifier": "stdlib-only independent audit (no numpy/scipy)",
+  "section5_table_checks": [
+    {
+      "g": 0.2,
+      "lambda": 1.4,
+      "K": 0.205625,
+      "sufficient_period_eq12": 17.02127659574468,
+      "positive_root_q_q_eq_1": 17.735562309738587,
+      "obstruction_eq17": null
+    },
+    {
+      "g": 0.8,
+      "lambda": 1.6,
+      "K": 1.075625,
+      "sufficient_period_eq12": 0.9296920395119117,
+      "positive_root_q_q_eq_1": 1.3852216729602151,
+      "obstruction_eq17": 3.066179915582234
+    },
+    {
+      "g": 1.5,
+      "lambda": 1.6,
+      "K": 3.0006250000000003,
+      "sufficient_period_eq12": 0.17774074845518292,
+      "positive_root_q_q_eq_1": 0.3270821473603638,
+      "obstruction_eq17": 1.3984237955233951
+    }
+  ],
+  "mean_infidelity_random_cases": 300,
+  "max_bound_violation": 0.0,
+  "max_sharpness_error": 1.344242569700782e-06,
+  "critical_gain_g_c": 0.5244044240850758,
+  "critical_period_g_0.8": 2.9646930687797175,
+  "critical_period_g_1.5": 1.3830982173825634,
+  "all_assertions_passed": true
+}

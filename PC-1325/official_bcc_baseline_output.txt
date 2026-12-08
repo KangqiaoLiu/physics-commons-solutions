@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L2", "score": 0.8086510275718788, "objective": 0.8086510275718788, "improves_record": false, "message": "The submitted pattern is the reference BCC construction.", "objective_interval": ["0.8086510275718787280422995856303458799825048990210702305411316760", "0.8086510275718787285527432330366547704256820270572455382245039867"]}

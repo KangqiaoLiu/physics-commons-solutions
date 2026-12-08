@@ -1,0 +1,36 @@
+{
+  "verifier": "stdlib-only independent audit (no numpy/scipy)",
+  "section5_table_checks": [
+    {
+      "g": 0.2,
+      "lambda": 1.4,
+      "K": 0.205625,
+      "sufficient_period_eq12": 17.02127659574468,
+      "positive_root_q_q_eq_1": 17.735562309738587,
+      "obstruction_eq17": null
+    },
+    {
+      "g": 0.8,
+      "lambda": 1.6,
+      "K": 1.075625,
+      "sufficient_period_eq12": 0.9296920395119117,
+      "positive_root_q_q_eq_1": 1.3852216729602151,
+      "obstruction_eq17": 3.066179915582234
+    },
+    {
+      "g": 1.5,
+      "lambda": 1.6,
+      "K": 3.0006250000000003,
+      "sufficient_period_eq12": 0.17774074845518292,
+      "positive_root_q_q_eq_1": 0.3270821473603638,
+      "obstruction_eq17": 1.3984237955233951
+    }
+  ],
+  "mean_infidelity_random_cases": 300,
+  "max_bound_violation": 0.0,
+  "max_sharpness_error": 1.344242569700782e-06,
+  "critical_gain_g_c": 0.5244044240850758,
+  "critical_period_g_0.8": 2.9646930687797175,
+  "critical_period_g_1.5": 1.3830982173825634,
+  "all_assertions_passed": true
+}
