@@ -1,0 +1,3 @@
+PASS: cut-based §2.3 paths, adjacent-zero cycles, gapped-zero cycles, top shifts: [500, 500, 500, 500]
+L=4,...,202 for §2.3/adjacent/top; L=6,...,204 for gapped (all even).
+Tests compare labeled configurations and exact signs, not rotation-invariant amplitudes.

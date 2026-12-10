@@ -1,0 +1,37 @@
+PeriodicRepresentatives.lean:17:43: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PeriodicRepresentatives.lean:17:43: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PeriodicRepresentatives.lean:44:74: warning: This simp argument is unused:
+  List.append_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PeriodicRepresentatives.lean:39:59: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PeriodicRepresentatives.lean:39:59: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PeriodicRepresentatives.lean:86:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PeriodicRepresentatives.lean:86:45: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'PC3072WordReduction.PeriodicSeam.odd_plus_positive_zeros_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PC3072WordReduction.PeriodicSeam.odd_plus_positive_zeros_determined' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PC3072WordReduction.PeriodicSeam.odd_plus_positive_zeros_vanish' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PC3072WordReduction.PeriodicSeam.even_plus_at_least_two_zeros_vanish' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

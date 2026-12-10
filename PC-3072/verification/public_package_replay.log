@@ -1,0 +1,65 @@
+
+== check_periodic_paths.py ==
+PASS: 4088 one-minus normalization checks; 10098 canonical cases (even L=4,...,200), plus both top-sector and one-zero seam cycles.
+
+== check_seam_cut.py ==
+PASS: cut-based §2.3 paths, adjacent-zero cycles, gapped-zero cycles, top shifts: [500, 500, 500, 500]
+L=4,...,202 for §2.3/adjacent/top; L=6,...,204 for gapped (all even).
+Tests compare labeled configurations and exact signs, not rotation-invariant amplitudes.
+
+== check_representatives.py ==
+PASS: odd-positive transport / even-at-least-two vanishing paths: [25755, 25755]
+All admissible p,z at even L=4,...,204; five cuts per representative.
+Exact rational coefficients; adjacent-minus endpoint; no translation symmetry assumed.
+
+== check_integer_mps.py ==
+UTC: 2026-12-10T06:21:47.189533+00:00
+PASS: 120 full ground, 92 independent ground, 324 successive raising, 108 nilpotence-on-V, 216 two-phase coherent expansion, 200 two-phase local constraint, 81 high-weight expansion, 75 high-weight constraint entries.
+PASS: 1,216 exact local certificate entry equalities; actual Lean literals parsed and compared.
+PASS: 5,049 representative products/traces for every tower index at even L=4,...,200.
+PASS: 162 trace pairings (two phases, 27 triples, three exterior matrices).
+Finite regression checks only; the universal claim is the inductive Lean source, not these tests.
+
+== check_energy_spacing.py ==
+PASS marked block products and lengths: 800
+PASS full marked MPS amplitudes: 110
+PASS exact local ratio identities (including seam and marker replacement): 263508
+PASS repeated one-bit row comparisons: 38400
+PASS arbitrary-phase integer/normalized transfer bridge: 16382
+PASS separated-defect exact ratio and nonzero tests: 17750
+PASS explicit extra-sector geometry and parity tests: 700
+PASS exact linear elimination identities: 1000
+All Python checks passed. These tests are not Lean verification.
+
+== check_open_chain.py ==
+PASS left boundary span entries: 15
+PASS exact m=0 cancellation row identities (coefficient 2): 2
+PASS coefficient-1 failure witness: 1
+PASS local exact raised-space scalar equations: 704
+PASS required local rows match existing certificate: 22
+PASS exhaustive physical words, lengths 3..10: 88560
+PASS allowed support words among them: 60
+PASS additional long-chain paths, lengths 3..256: 3047
+PASS marked-minus derivations (incl. generated terms): 288247
+PASS marked-minus strictly decreasing steps: 392876
+PASS marked-minus terminal constraints: 288247
+PASS multi-zero derivations: 2744
+PASS zero-over-plus-pair rewrites: 16711
+No Lean verification or dimension calculation performed.
+
+== check_virtual_raising.py ==
+PASS: 9,841 integer identities over all strings for 0 <= n <= 8
+
+== check_official_extra_energy.py ==
+UTC start: 2026-12-10T06:21:53.170533+00:00
+PASS n=60, r=1, n mod 4=0
+PASS n=62, r=1, n mod 4=2
+PASS n=120, r=2, n mod 4=0
+PASS n=122, r=2, n mod 4=2
+PASS n=196, r=3, n mod 4=0
+PASS n=198, r=3, n mod 4=2
+PASS n=288, r=4, n mod 4=0
+PASS n=290, r=4, n mod 4=2
+Exact checks: {'rows': 12736, 'columns': 571320, 'off_grade': 557582, 'wrapped': 114, 'move': 540, 'geometry': 3528, 'identities': 36}
+All exact tests passed; NOT Lean verification.
+UTC end: 2026-12-10T06:21:57.049631+00:00

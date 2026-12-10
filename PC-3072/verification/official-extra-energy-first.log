@@ -1,0 +1,638 @@
+[2026-12-10T05:45:02Z] Lean build OfficialExtraEnergy with the pinned official input
+Lean compile DefectTransfer
+'PC3072Transfer.phase_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072Transfer.shift_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072Transfer.defect_trace_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072Transfer.replacement_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072Transfer.replacement_one_vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072Transfer.transfer_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072Transfer.seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072Transfer.even_word_trace_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean compile EnergySpacing
+EnergySpacing.lean:53:49: warning: This simp argument is unused:
+  zsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [P, Matrix.mul_apply, Fin.sum_univ_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EnergySpacing.lean:53:63: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:53:67: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:53:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+EnergySpacing.lean:56:56: warning: This simp argument is unused:
+  zsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [P, Matrix.trace, Matrix.diag, Fin.sum_univ_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EnergySpacing.lean:59:74: warning: This simp argument is unused:
+  zsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [P, Matrix.trace, Matrix.diag, Matrix.mul_apply, Fin.sum_univ_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EnergySpacing.lean:59:88: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:59:92: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:59:92: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+EnergySpacing.lean:170:23: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:170:27: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:170:27: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+EnergySpacing.lean:207:57: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:207:57: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+EnergySpacing.lean:247:36: warning: Variable name `hM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+EnergySpacing.lean:300:19: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:300:19: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+EnergySpacing.lean:356:34: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:356:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+EnergySpacing.lean:365:26: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:365:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+EnergySpacing.lean:375:44: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:376:44: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:375:44: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+EnergySpacing.lean:376:44: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+EnergySpacing.lean:381:51: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:381:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+EnergySpacing.lean:384:88: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:384:92: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:384:92: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+EnergySpacing.lean:400:24: warning: This simp argument is unused:
+  nsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EnergySpacing.lean:400:38: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:400:38: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+EnergySpacing.lean:435:18: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:435:22: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:435:22: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+EnergySpacing.lean:464:25: warning: Variable name `hM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+EnergySpacing.lean:617:37: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+EnergySpacing.lean:622:26: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+EnergySpacing.lean:622:34: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+EnergySpacing.lean:626:27: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+EnergySpacing.lean:626:35: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+EnergySpacing.lean:630:17: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+EnergySpacing.lean:634:21: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+EnergySpacing.lean:639:20: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+EnergySpacing.lean:640:53: warning: This simp argument is unused:
+  zsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.trace, Matrix.diag, Fin.sum_univ_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EnergySpacing.lean:640:67: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:640:67: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+EnergySpacing.lean:696:18: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:696:22: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:696:22: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+EnergySpacing.lean:711:34: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:711:38: warning: Unused tactic linter: `omega` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:712:35: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:712:39: warning: Unused tactic linter: `omega` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:711:38: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+EnergySpacing.lean:712:39: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+EnergySpacing.lean:727:35: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:727:35: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+EnergySpacing.lean:752:21: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:752:25: warning: Unused tactic linter: `omega` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:752:25: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'PC3072Energy.block_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072Energy.blocks_trace_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072Energy.local_one_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072Energy.tower_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072Energy.raw_defect_replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072Energy.separated_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072Energy.extra_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072Energy.extra_extrapolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072Energy.periodic_energy_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean compile OfficialExtraEnergy
+OfficialExtraEnergy.lean:37:41: warning: This simp argument is unused:
+  hpz
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cfg, d, hi, Ne.symm hpz]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+OfficialExtraEnergy.lean:38:16: warning: This simp argument is unused:
+  Finset.sum_ite
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [grade, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+OfficialExtraEnergy.lean:41:19: error: unsolved goals
+case pos
+n : ℕ
+p z : Spin
+a : Config n
+h : grade p z a = 0
+i : Fin n
+hn : ¬a i = p
+hz : a i = z
+hi : z = p
+⊢ False
+OfficialExtraEnergy.lean:55:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+OfficialExtraEnergy.lean:64:30: error: unsolved goals
+n : ℕ
+p z : Spin
+hpz : p ≠ z
+a : Config n
+h : grade p z a = 1
+k : Fin n
+hk : a k ≠ p
+hkle : d p z (a k) ≤ grade p z a
+hkz : a k = z
+⊢ ¬z = p
+OfficialExtraEnergy.lean:76:56: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e ≥ 0
+  c ≥ 0
+  c - e ≤ -1
+  b ≥ 0
+  b - c ≥ 1
+  b - e ≤ -1
+where
+ b := ↑↑k
+ c := ↑↑i
+ e := ↑n
+OfficialExtraEnergy.lean:64:41: warning: This simp argument is unused:
+  hk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [d, hkz]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+OfficialExtraEnergy.lean:99:17: error: unexpected token '→'; expected term
+OfficialExtraEnergy.lean:122:17: error: unexpected token '→'; expected term
+OfficialExtraEnergy.lean:131:18: error: unexpected token '→'; expected term
+OfficialExtraEnergy.lean:152:18: error: unexpected token '→'; expected term
+OfficialExtraEnergy.lean:186:125: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+OfficialExtraEnergy.lean:186:121: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OfficialExtraEnergy.lean:186:125: warning: Unused tactic linter: `omega` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OfficialExtraEnergy.lean:229:58: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+OfficialExtraEnergy.lean:301:66: error: Type mismatch
+  Eq.symm this
+has type
+  (b, (e a).2).2 ⟨i, hi⟩ = (e (e.symm (b, (e a).2))).2 ⟨i, hi⟩
+but is expected to have type
+  a i = e.symm (b, u) i
+OfficialExtraEnergy.lean:302:19: error: Tactic `rewrite` failed: motive is not type correct:
+  fun _a =>
+    (if _a then M (fun offset => a (blockSite t offset)) fun offset => e.symm (b, u) (blockSite t offset) else 0) =
+      if u = (e a).2 then M (cut t a) b else 0
+Error: Application type mismatch: The argument
+  Nat.decidableForallFin fun j => j ∉ Set.range (blockSite t) → a j = e.symm (b, u) j
+has type
+  Decidable (∀ i ∉ Set.range (blockSite t), a i = e.symm (b, u) i)
+but is expected to have type
+  Decidable _a
+in the application
+  @ite ℂ _a (Nat.decidableForallFin fun j => j ∉ Set.range (blockSite t) → a j = e.symm (b, u) j)
+
+Explanation: The rewrite tactic rewrites an expression 'e' using an equality 'a = b' by the following process. First, it looks for all 'a' in 'e'. Second, it tries to abstract these occurrences of 'a' to create a function 'm := fun _a => ...', called the *motive*, with the property that 'm a' is definitionally equal to 'e'. Third, we observe that 'congrArg' implies that 'm a = m b', which can be used with lemmas such as 'Eq.mpr' to change the goal. However, if 'e' depends on specific properties of 'a', then the motive 'm' might not typecheck.
+
+Possible solutions: use rewrite's 'occs' configuration option to limit which occurrences are rewritten, or use 'simp' or 'conv' mode, which have strategies for certain kinds of dependencies (these tactics can handle proofs and 'Decidable' instances whose types depend on the rewritten term, and 'simp' can apply user-defined '@[congr]' theorems as well).
+
+n r : ℕ
+t : Fin n
+hr : r ≤ n
+M : Operator r
+v : Config n → ℂ
+a : Config n
+e : Config n ≃ Config r × (Outside t → Spin) := coord t hr
+hsum : ∑ s, embedBlock t M a s * v s = ∑ q, embedBlock t M a (e.symm q) * v (e.symm q)
+b : Config r
+hb : b ∈ Finset.univ
+u : Outside t → Spin
+hh : (e (e.symm (b, u))).1 = (b, u).1
+hq : (e (e.symm (b, u))).2 = (b, u).2
+hout : (∀ i ∉ Set.range (blockSite t), a i = e.symm (b, u) i) ↔ u = (e a).2
+⊢ (if ∀ j ∉ Set.range (blockSite t), a j = e.symm (b, u) j then
+      M (fun offset => a (blockSite t offset)) fun offset => e.symm (b, u) (blockSite t offset)
+    else 0) =
+    if u = (e a).2 then M (cut t a) b else 0
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  function expected
+    M fun offset => a (blockSite t offset)
+OfficialExtraEnergy.lean:358:16: error: unexpected token '→'; expected term
+OfficialExtraEnergy.lean:374:58: error: unexpected token ')'; expected term
+OfficialExtraEnergy.lean:374:49: error: Type mismatch
+  ↑t + r
+has type
+  ℕ
+but is expected to have type
+  Prop
+OfficialExtraEnergy.lean:366:64: error: unsolved goals
+case out
+n r : ℕ
+p z : Spin
+hpz : p ≠ z
+S : Finset (Fin n)
+hS : Isolated r S
+t j k : Fin n
+hj : j ∈ S
+hsee : sees t j
+hk : sees t k
+hi : ↑t + r ≤ n ∧ ↑t ≤ ↑j ∧ ↑j < ↑t + r
+hkI : ↑t ≤ ↑k ∧ ↑k < ↑t + r
+f : ℕ → Bool := bits p z (cfg p z S)
+g : ℕ → Bool := bits p z (cfg p z (move S j k))
+m : ℕ := n - (↑t + r)
+hlen : n = ↑t + r + m
+i : ℕ
+hin : i < n
+hout : InitialSeg (fun x1 x2 => sorry) fun x1 x2 => sorry
+⊢ ?m.113 i hin hout
+
+n r : ℕ
+p z : Spin
+hpz : p ≠ z
+S : Finset (Fin n)
+hS : Isolated r S
+t j k : Fin n
+hj : j ∈ S
+hsee : sees t j
+hk : sees t k
+hi : ↑t + r ≤ n ∧ ↑t ≤ ↑j ∧ ↑j < ↑t + r
+hkI : ↑t ≤ ↑k ∧ ↑k < ↑t + r
+f : ℕ → Bool := bits p z (cfg p z S)
+g : ℕ → Bool := bits p z (cfg p z (move S j k))
+m : ℕ := n - (↑t + r)
+hlen : n = ↑t + r + m
+out : (i : ℕ) → (hin : i < n) → (hout : InitialSeg (fun x1 x2 => sorry) fun x1 x2 => sorry) → ?m.113 i hin hout
+⊢ ∃ l q,
+    scan (bits p z (cfg p z S)) 0 n = l ++ pos j :: q ∧ scan (bits p z (cfg p z (move S j k))) 0 n = l ++ pos k :: q
+OfficialExtraEnergy.lean:542:2: error: unsolved goals
+n r : ℕ
+p z : Spin
+hpz : p ≠ z
+S : Finset (Fin n)
+t : Fin n
+hr : r ≤ n
+M : Operator r
+v : Config n → ℂ
+hweight : ∀ (b : Config n), grade p z b ≠ S.card → v b = 0
+hn : v (cfg p z S) ≠ 0
+hno : ∀ j ∈ S, ¬sees t j
+a : Config n := cfg p z S
+hc : cut t (cfg p z S) = cut t (allPlus p)
+hgrade : grade p z (allPlus p) = 0
+hz : ∀ (b : Config r), b ≠ cut t a → v (merge t hr a b) = 0
+⊢ M (allPlus p) (allPlus p) * v a / v a = M (allPlus p) (allPlus p)
+OfficialExtraEnergy.lean:582:31: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+OfficialExtraEnergy.lean:587:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+OfficialExtraEnergy.lean:587:25: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OfficialExtraEnergy.lean:647:20: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+OfficialExtraEnergy.lean:649:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+OfficialExtraEnergy.lean:647:35: warning: Unused tactic linter: `change normRow t (h t) v (cfg p z S) = _` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OfficialExtraEnergy.lean:664:41: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+OfficialExtraEnergy.lean:681:4: error: unsolved goals
+case neg
+n r : ℕ
+p z : Spin
+hpz : p ≠ z
+hr : r ≤ n
+H : Operator n
+h : Fin n → Operator r
+hH : H = ∑ t, embedBlock t (h t)
+S : Finset (Fin n)
+hS : Isolated r S
+heven : n % 2 = 0
+hcount : (scan (bits p z (cfg p z S)) 0 n).length % 2 = 0
+hn : rawAmp p z (cfg p z S) ≠ 0
+E : ℂ
+he : Matrix.mulVec H (tower p z S.card) = E • tower p z S.card
+v : Config n → ℂ := tower p z S.card
+hbase : v (cfg p z S) ≠ 0
+hweight : ∀ (b : Config n), grade p z b ≠ S.card → v b = 0
+t : Fin n
+hx : ¬∃ j ∈ S, sees t j
+hh : ∀ j ∈ S, ¬sees t j
+hz : (∑ j ∈ S, if sees t j then zRow p z t j (h t) - fRow p (h t) else 0) = 0
+⊢ h t (allPlus p) (allPlus p) = fRow p (h t)
+OfficialExtraEnergy.lean:716:27: error: Application type mismatch: The argument
+  hj
+has type
+  j ∈ k :: xs
+but is expected to have type
+  j ∈ xs
+in the application
+  ha j hj
+OfficialExtraEnergy.lean:722:8: error(lean.unknownIdentifier): Unknown identifier `scan_exact`
+OfficialExtraEnergy.lean:723:2: error: No goals to be solved
+OfficialExtraEnergy.lean:801:106: error: Tactic `subst` failed: invalid equality proof, it is not of the form (x = t) or (t = x)
+  x = l ∨ x ∈ []
+
+case inr
+n r : ℕ
+p z : Spin
+hpz : p ≠ z
+hr : 1 ≤ r
+hrn : r ≤ n
+hL : 4 * (2 * r + 1) * (r + 4) ≤ n
+heven : n % 2 = 0
+H : Operator n
+h : Fin n → Operator r
+hH : H = ∑ t, embedBlock t (h t)
+i k : Fin 4
+a b : Bool
+hi : i < k
+hpar : (a ^^ b) = decide (n % 4 = 2)
+E : ℂ
+he : Matrix.mulVec H (tower p z 2) = E • tower p z 2
+j : Fin n := slotSite n r hr hL i a
+l : Fin n := slotSite n r hr hL k b
+hs : pos j + r < pos l
+hn : j ≠ l
+htr : defectTrace [pos j, pos l] (decide (n % 4 = 2)) ≠ 0
+x : Fin n
+h✝ : x = l ∨ x ∈ []
+⊢ Interior n r x
+OfficialExtraEnergy.lean:802:14: error: Expected type must not contain free variables
+  [slotSite n r hr hL i a, slotSite n r hr hL k b].length % 2 = 0
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+OfficialExtraEnergy.lean:803:2: error: Tactic `simp` failed with a nested error:
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+OfficialExtraEnergy.lean:801:60: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.mem_cons] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+OfficialExtraEnergy.lean:839:99: error: Tactic `subst` failed: invalid equality proof, it is not of the form (x = t) or (t = x)
+  x = m ∨ x ∈ []
+
+case inr.inr.inr
+n r : ℕ
+p z : Spin
+hpz : p ≠ z
+hr : 1 ≤ r
+hrn : r ≤ n
+hL : 4 * (2 * r + 1) * (r + 4) ≤ n
+heven : n % 2 = 0
+H : Operator n
+h : Fin n → Operator r
+hH : H = ∑ t, embedBlock t (h t)
+a b c d' : Bool
+hpar : (a ^^ (b ^^ (c ^^ d'))) = decide (n % 4 = 2)
+E : ℂ
+he : Matrix.mulVec H (tower p z 4) = E • tower p z 4
+j : Fin n := slotSite n r hr hL 0 a
+k : Fin n := slotSite n r hr hL 1 b
+l : Fin n := slotSite n r hr hL 2 c
+m : Fin n := slotSite n r hr hL 3 d'
+h01 : pos j + r < pos k
+h02 : pos j + r < pos l
+h03 : pos j + r < pos m
+h12 : pos k + r < pos l
+h13 : pos k + r < pos m
+h23 : pos l + r < pos m
+ne01 : j ≠ k
+ne02 : j ≠ l
+ne03 : j ≠ m
+ne12 : k ≠ l
+ne13 : k ≠ m
+ne23 : l ≠ m
+htr : defectTrace [pos j, pos k, pos l, pos m] (decide (n % 4 = 2)) ≠ 0
+x : Fin n
+h✝ : x = m ∨ x ∈ []
+⊢ Interior n r x
+OfficialExtraEnergy.lean:840:14: error: Expected type must not contain free variables
+  [slotSite n r hr hL 0 a, slotSite n r hr hL 1 b, slotSite n r hr hL 2 c, slotSite n r hr hL 3 d'].length % 2 = 0
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+OfficialExtraEnergy.lean:841:2: error: Tactic `simp` failed with a nested error:
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+OfficialExtraEnergy.lean:839:45: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.mem_cons] at hx
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+OfficialExtraEnergy.lean:899:6: error: unsolved goals
+case pos
+n : ℕ
+p z : Spin
+hpz : p ≠ z
+hp : spinZ p = 1
+hz : spinZ z = 0
+hm : ∀ (x : Spin), x ≠ p → x ≠ z → spinZ x = -1
+a : Config n
+i : Fin n
+hP : ¬a i = p
+hZ : a i = z
+⊢ 0 = 1 - if z = p then 0 else 1
+OfficialExtraEnergy.lean:900:6: error: unsolved goals
+case neg
+n : ℕ
+p z : Spin
+hpz : p ≠ z
+hp : spinZ p = 1
+hz : spinZ z = 0
+hm : ∀ (x : Spin), x ≠ p → x ≠ z → spinZ x = -1
+a : Config n
+i : Fin n
+hP : ¬a i = p
+hZ : ¬a i = z
+⊢ -1 = 1 - 2
+OfficialExtraEnergy.lean:899:16: warning: This simp argument is unused:
+  hP
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [d, hZ, hz]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'PC3072OfficialExtra.embed_row' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PC3072OfficialExtra.raw_move' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PC3072OfficialExtra.row_one' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PC3072OfficialExtra.isolated_energy' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PC3072OfficialExtra.official_extra_midpoint' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PC3072OfficialExtra.official_extra_extrapolation' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PC3072OfficialExtra.magnetic_grade' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PC3072OfficialExtra.official_extra_midpoint_state' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PC3072OfficialExtra.official_extra_extrapolation_state' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+Traceback (most recent call last):
+  File "<stdin>", line 11, in <module>
+  File "<stdin>", line 10, in build
+  File "[RUNTIME]/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['[WORK]/lean-pc2620-smoke/lean-4.35.0-linux/bin/lean', '-o', '[WORK]/pc3072_integration/build/OfficialExtraEnergy.olean', 'OfficialExtraEnergy.lean']' returned non-zero exit status 1.
+exit=1

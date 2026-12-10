@@ -1,0 +1,8 @@
+Lean compile OfficialEnergyFinish
+'PC3072OfficialBridge.official_periodic_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean compile OfficialOpenConclusion
+OfficialOpenConclusion.lean:25:15: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+'PC3072OfficialBridge.official_periodic_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072OfficialBridge.official_open_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'pc3072_verified_answer' depends on axioms: [propext, Classical.choice, Quot.sound]

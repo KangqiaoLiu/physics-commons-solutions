@@ -1,0 +1,36 @@
+IntegerMPS.lean:310:15: error: Application type mismatch: The argument
+  true
+has type
+  Bool
+but is expected to have type
+  ℕ
+in the application
+  zero_run true
+IntegerMPS.lean:308:81: error: unsolved goals
+k : ℕ
+⊢ coherent true plus * (tensor minus * wordProduct true (List.replicate (2 * k) zero)) = repValue 0
+IntegerMPS.lean:321:66: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+IntegerMPS.lean:321:66: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+IntegerMPS.lean:335:30: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  coherent true plus * coherent false plus * repValue ?n
+in the target expression
+  coherent true plus * coherent (!true) plus * repValue n = repValue (n + 1)
+
+case succ
+k n : ℕ
+ih : wordProduct true (representative n k) = repValue n
+hword : representative (n + 1) k = plus :: plus :: representative n k
+⊢ coherent true plus * coherent (!true) plus * repValue n = repValue (n + 1)
+'PC3072IntegerMPS.wordProduct_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072IntegerMPS.all_ground_constraints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072IntegerMPS.independent_ground_constraints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072IntegerMPS.odd_raised_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072IntegerMPS.even_raised_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072IntegerMPS.all_local_constraints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072IntegerMPS.high_weight_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072IntegerMPS.representative_trace_ne_zero' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PC3072IntegerMPS.tower_representative_ne_zero' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

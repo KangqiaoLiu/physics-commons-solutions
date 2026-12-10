@@ -1,0 +1,130 @@
+[2026-12-10T05:46:17Z] Lean build OfficialExtraEnergy, third pass
+Lean compile OfficialExtraEnergy
+OfficialExtraEnergy.lean:38:41: warning: This simp argument is unused:
+  hpz
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cfg, d, hi, Ne.symm hpz]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+OfficialExtraEnergy.lean:39:16: warning: This simp argument is unused:
+  Finset.sum_ite
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [grade, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+OfficialExtraEnergy.lean:49:49: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+OfficialExtraEnergy.lean:49:49: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OfficialExtraEnergy.lean:56:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+OfficialExtraEnergy.lean:65:41: warning: This simp argument is unused:
+  hk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [d, hkz, Ne.symm hpz]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+OfficialExtraEnergy.lean:77:68: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+OfficialExtraEnergy.lean:77:64: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OfficialExtraEnergy.lean:77:68: warning: Unused tactic linter: `omega` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OfficialExtraEnergy.lean:149:73: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+OfficialExtraEnergy.lean:149:73: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OfficialExtraEnergy.lean:181:63: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+OfficialExtraEnergy.lean:181:63: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OfficialExtraEnergy.lean:187:125: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+OfficialExtraEnergy.lean:187:121: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OfficialExtraEnergy.lean:187:125: warning: Unused tactic linter: `omega` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OfficialExtraEnergy.lean:230:58: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+OfficialExtraEnergy.lean:413:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+OfficialExtraEnergy.lean:415:38: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+OfficialExtraEnergy.lean:413:26: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OfficialExtraEnergy.lean:415:38: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OfficialExtraEnergy.lean:573:31: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+OfficialExtraEnergy.lean:578:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+OfficialExtraEnergy.lean:578:25: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OfficialExtraEnergy.lean:638:20: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+OfficialExtraEnergy.lean:640:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+OfficialExtraEnergy.lean:638:35: warning: Unused tactic linter: `change normRow t (h t) v (cfg p z S) = _` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OfficialExtraEnergy.lean:655:41: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+OfficialExtraEnergy.lean:681:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+OfficialExtraEnergy.lean:681:60: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OfficialExtraEnergy.lean:903:16: warning: This simp argument is unused:
+  hP
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [d, hZ, hz, Ne.symm hpz]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'PC3072OfficialExtra.embed_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072OfficialExtra.raw_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072OfficialExtra.row_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072OfficialExtra.isolated_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072OfficialExtra.official_extra_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072OfficialExtra.official_extra_extrapolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072OfficialExtra.magnetic_grade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072OfficialExtra.official_extra_midpoint_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072OfficialExtra.official_extra_extrapolation_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

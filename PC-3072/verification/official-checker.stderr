@@ -1,0 +1,3 @@
+UTC 2026-12-10T05:57:40Z
+checker git blob 03113db8f9839a840bdfbcc8ef83a16a6a01b5fa
+command: bash [WORK]/pc2620_repair/run_in_mount.sh /usr/bin/python3 -I [WORK]/pc3072_integration/private/verifier/check.py [WORK]/pc3072_integration/private/submission-final

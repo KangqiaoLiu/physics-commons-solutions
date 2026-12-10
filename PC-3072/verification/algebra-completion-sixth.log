@@ -1,0 +1,11 @@
+OfficialBondCompletion.lean:73:61: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+OfficialBondCompletion.lean:73:57: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OfficialBondCompletion.lean:73:61: warning: Unused tactic linter: `omega` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'PC3072OfficialBridge.constraint_range_linked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072OfficialBridge.official_kill_commonKernel_mem' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+UTC start: 2026-12-10T05:44:41.885867+00:00
+PASS n=60, r=1, n mod 4=0
+PASS n=62, r=1, n mod 4=2
+PASS n=120, r=2, n mod 4=0
+PASS n=122, r=2, n mod 4=2
+PASS n=196, r=3, n mod 4=0
+PASS n=198, r=3, n mod 4=2
+PASS n=288, r=4, n mod 4=0
+PASS n=290, r=4, n mod 4=2
+Exact checks: {'rows': 12736, 'columns': 571320, 'off_grade': 557582, 'wrapped': 114, 'move': 540, 'geometry': 3528, 'identities': 36}
+All exact tests passed; NOT Lean verification.
+UTC end: 2026-12-10T05:44:46.780261+00:00

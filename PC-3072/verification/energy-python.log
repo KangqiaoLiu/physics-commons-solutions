@@ -1,0 +1,9 @@
+PASS marked block products and lengths: 800
+PASS full marked MPS amplitudes: 110
+PASS exact local ratio identities (including seam and marker replacement): 263508
+PASS repeated one-bit row comparisons: 38400
+PASS arbitrary-phase integer/normalized transfer bridge: 16382
+PASS separated-defect exact ratio and nonzero tests: 17750
+PASS explicit extra-sector geometry and parity tests: 700
+PASS exact linear elimination identities: 1000
+All Python checks passed. These tests are not Lean verification.

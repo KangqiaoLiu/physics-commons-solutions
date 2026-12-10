@@ -1,0 +1,3 @@
+PASS: odd-positive transport / even-at-least-two vanishing paths: [25755, 25755]
+All admissible p,z at even L=4,...,204; five cuts per representative.
+Exact rational coefficients; adjacent-minus endpoint; no translation symmetry assumed.

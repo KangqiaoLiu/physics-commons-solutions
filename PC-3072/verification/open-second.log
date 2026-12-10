@@ -1,0 +1,8 @@
+'PC3072WordReduction.OpenChain.leftBoundary_of_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072WordReduction.OpenChain.leftBoundary_of_fixed_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072WordReduction.OpenChain.left_m0_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072WordReduction.OpenChain.minus_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072WordReduction.OpenChain.many_zero_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072WordReduction.OpenChain.open_bad_word_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072WordReduction.OpenChain.open_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072WordReduction.OpenChain.open_support_cases' depends on axioms: [propext, Classical.choice, Quot.sound]

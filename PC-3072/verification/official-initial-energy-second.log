@@ -1,0 +1,38 @@
+Lean compile OfficialInitialEnergy
+OfficialInitialEnergy.lean:19:55: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+OfficialInitialEnergy.lean:19:51: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OfficialInitialEnergy.lean:19:55: warning: Unused tactic linter: `norm_num` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+OfficialInitialEnergy.lean:48:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+OfficialInitialEnergy.lean:118:6: error: Type mismatch
+  official_coherent_fullRow he
+    (Decidable.byContradiction fun a_1 => official_initial_tower_affine._proof_1_8 hn hne slack j pre a b off a_1) hrn
+    (span pre) off hpre_lt hpre_even (U S) (W S) (hwlen S) (hfit S) (T j)
+has type
+  (embedBlock (cutSite ⋯ (span pre + off)) (T j) *ᵥ coherentTrace) (cutConfig (span pre) (U S ++ W S) ⋯) /
+      coherentTrace (cutConfig (span pre) (U S ++ W S) ⋯) =
+    fullRow (U S) (W S) off r (wordColumns r) (wordEntry (T j))
+but is expected to have type
+  (embedBlock (cutSite ⋯ (span pre + off)) (T (cutSite ⋯ (span pre + off))) *ᵥ coherentTrace)
+        (cutConfig (span pre) (U S ++ W S) ⋯) /
+      coherentTrace (cutConfig (span pre) (U S ++ W S) ⋯) =
+    fullRow (U S) (W S) off r (wordColumns r) (wordEntry (T (cutSite ⋯ (span pre + off))))
+OfficialInitialEnergy.lean:143:18: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'PC3072OfficialBridge.official_initial_tower_affine' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Traceback (most recent call last):
+  File "<stdin>", line 11, in <module>
+  File "<stdin>", line 10, in build
+  File "[RUNTIME]/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['[WORK]/lean-pc2620-smoke/lean-4.35.0-linux/bin/lean', '-o', '[WORK]/pc3072_integration/build/OfficialInitialEnergy.olean', 'OfficialInitialEnergy.lean']' returned non-zero exit status 1.

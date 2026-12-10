@@ -1,0 +1,411 @@
+EnergySpacing.lean:53:49: warning: This simp argument is unused:
+  zsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [P, Matrix.mul_apply, Fin.sum_univ_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EnergySpacing.lean:53:63: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:53:67: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:53:67: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+EnergySpacing.lean:56:56: warning: This simp argument is unused:
+  zsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [P, Matrix.trace, Matrix.diag, Fin.sum_univ_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EnergySpacing.lean:59:74: warning: This simp argument is unused:
+  zsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [P, Matrix.trace, Matrix.diag, Matrix.mul_apply, Fin.sum_univ_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EnergySpacing.lean:59:88: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:59:92: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:59:92: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+EnergySpacing.lean:115:11: error: Expected type must not contain free variables
+  blockFactor [] S ≠ 0
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+EnergySpacing.lean:162:20: error: Application type mismatch: The argument
+  wordProduct true (u ++ blocksWord outside S)
+has type
+  Mat
+but is expected to have type
+  Matrix ?m.36 ?m.36 ℂ
+in the application
+  Matrix.trace (wordProduct true (u ++ blocksWord outside S))
+EnergySpacing.lean:176:45: error: No goals to be solved
+EnergySpacing.lean:176:8: error: unsolved goals
+case nil
+α : Type u_1
+v : List α
+n : ℕ
+h : n ≤ [].length
+this : n = 0
+⊢ List.take n ([] ++ v) = List.take n []
+EnergySpacing.lean:187:45: error: No goals to be solved
+EnergySpacing.lean:187:8: error: unsolved goals
+case nil
+α : Type u_1
+v : List α
+n : ℕ
+h : n ≤ [].length
+this : n = 0
+⊢ List.drop n ([] ++ v) = List.drop n [] ++ v
+EnergySpacing.lean:201:57: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:201:57: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+EnergySpacing.lean:241:36: warning: Variable name `hM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+EnergySpacing.lean:276:20: error: Application type mismatch: The argument
+  wordProduct true (u ++ w)
+has type
+  Mat
+but is expected to have type
+  Matrix (?m.41 v) (?m.41 v) ℂ
+in the application
+  Matrix.trace (wordProduct true (u ++ w))
+EnergySpacing.lean:278:8: warning: declaration uses `sorry`
+EnergySpacing.lean:280:5: warning: Variable name `ho` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ho
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+EnergySpacing.lean:280:35: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+EnergySpacing.lean:281:5: warning: Variable name `hu` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hu
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+EnergySpacing.lean:281:30: warning: Variable name `hf` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hf
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+EnergySpacing.lean:282:5: warning: Variable name `hv` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hv
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+EnergySpacing.lean:282:36: warning: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+EnergySpacing.lean:285:2: warning: Unused tactic linter: `apply Finset.sum_congr rfl` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:286:2: warning: Unused tactic linter: `intro v hmem` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:287:2: warning: Unused tactic linter: `rw [row_cut u _ offset width hf, replace_cut u _ v offset width hf,
+  cut_ratio u (replace u offset width v) outside S ho hn hu (replace_length u v offset width hf (hv v hmem))
+    hd]` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:286:2: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+EnergySpacing.lean:287:2: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+EnergySpacing.lean:294:19: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:294:19: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+EnergySpacing.lean:350:34: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:350:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+EnergySpacing.lean:359:26: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:359:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+EnergySpacing.lean:369:44: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:370:44: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:369:44: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+EnergySpacing.lean:370:44: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+EnergySpacing.lean:375:51: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:375:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+EnergySpacing.lean:377:102: error: unsolved goals
+case false
+b : Block
+S : Finset ℕ
+h : b.bit S = false
+⊢ ↑(List.count plus (List.replicate (2 * b.k) zero)) - ↑(List.count minus (List.replicate (2 * b.k) zero)) = 0
+
+case true
+b : Block
+S : Finset ℕ
+h : b.bit S = true
+⊢ ↑(List.count plus (List.replicate (2 * (b.k - 1)) zero)) + 1 + 1 -
+      ↑(List.count minus (List.replicate (2 * (b.k - 1)) zero)) =
+    2
+EnergySpacing.lean:378:66: warning: This simp argument is unused:
+  List.count_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Block.word, markedBlock, h, wordWeight]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EnergySpacing.lean:394:24: warning: This simp argument is unused:
+  nsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EnergySpacing.lean:394:38: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:394:38: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+EnergySpacing.lean:411:4: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  h ≥ 0
+  g ≥ 0
+  g + h ≥ 1
+  f ≥ 0
+  e ≥ 0
+  e - f ≤ -1
+  d ≥ 0
+  d + e ≥ 0
+  c ≥ 0
+  c - d - e ≥ 1
+where
+ c := ↑(span bs)
+ d := ↑(span pre)
+ e := ↑off
+ f := ↑a.len
+ g := ↑pre.length
+ h := ↑rest.length
+EnergySpacing.lean:429:18: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:429:22: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:429:22: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+EnergySpacing.lean:458:25: warning: Variable name `hM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+EnergySpacing.lean:582:43: error: Expected type must not contain free variables
+  coherent (j % 2 == 0) zero ((fun i => i) ⟨0, ⋯⟩) ((fun i => i) ⟨0, ⋯⟩) =
+    letter (j + 1) true ((fun i => i) ⟨0, ⋯⟩) ((fun i => i) ⟨0, ⋯⟩)
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+EnergySpacing.lean:582:43: error: Expected type must not contain free variables
+  coherent (j % 2 == 0) zero ((fun i => i) ⟨0, ⋯⟩) ((fun i => i) ⟨1, ⋯⟩) =
+    letter (j + 1) true ((fun i => i) ⟨0, ⋯⟩) ((fun i => i) ⟨1, ⋯⟩)
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+EnergySpacing.lean:582:43: error: Expected type must not contain free variables
+  coherent (j % 2 == 0) zero ((fun i => i) ⟨1, ⋯⟩) ((fun i => i) ⟨0, ⋯⟩) =
+    letter (j + 1) true ((fun i => i) ⟨1, ⋯⟩) ((fun i => i) ⟨0, ⋯⟩)
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+EnergySpacing.lean:582:43: error: Expected type must not contain free variables
+  coherent (j % 2 == 0) zero ((fun i => i) ⟨1, ⋯⟩) ((fun i => i) ⟨1, ⋯⟩) =
+    letter (j + 1) true ((fun i => i) ⟨1, ⋯⟩) ((fun i => i) ⟨1, ⋯⟩)
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+EnergySpacing.lean:585:43: error: Expected type must not contain free variables
+  (letter (j + 1) true * G) ((fun i => i) ⟨0, ⋯⟩) ((fun i => i) ⟨0, ⋯⟩) =
+    (G * letter (j + 1) true) ((fun i => i) ⟨0, ⋯⟩) ((fun i => i) ⟨0, ⋯⟩)
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+EnergySpacing.lean:585:43: error: Expected type must not contain free variables
+  (letter (j + 1) true * G) ((fun i => i) ⟨0, ⋯⟩) ((fun i => i) ⟨1, ⋯⟩) =
+    (G * letter (j + 1) true) ((fun i => i) ⟨0, ⋯⟩) ((fun i => i) ⟨1, ⋯⟩)
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+EnergySpacing.lean:585:43: error: Expected type must not contain free variables
+  (letter (j + 1) true * G) ((fun i => i) ⟨1, ⋯⟩) ((fun i => i) ⟨0, ⋯⟩) =
+    (G * letter (j + 1) true) ((fun i => i) ⟨1, ⋯⟩) ((fun i => i) ⟨0, ⋯⟩)
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+EnergySpacing.lean:585:43: error: Expected type must not contain free variables
+  (letter (j + 1) true * G) ((fun i => i) ⟨1, ⋯⟩) ((fun i => i) ⟨1, ⋯⟩) =
+    (G * letter (j + 1) true) ((fun i => i) ⟨1, ⋯⟩) ((fun i => i) ⟨1, ⋯⟩)
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+EnergySpacing.lean:596:59: error: unsolved goals
+A B : Mat
+c : ℤ
+i j : Fin 2
+⊢ A i 0 * ↑c 0 0 * B 0 j + A i 0 * ↑c 0 1 * B 1 j + B 0 j * A i 1 * ↑c 1 0 + B 1 j * A i 1 * ↑c 1 1 =
+    A i 0 * B 0 j * c + B 1 j * A i 1 * c
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+EnergySpacing.lean:599:59: error: unsolved goals
+A B : Mat
+c : ℤ
+i j : Fin 2
+⊢ ↑c i 0 * A 0 0 * B 0 j + ↑c i 0 * A 0 1 * B 1 j + ↑c i 1 * A 1 0 * B 0 j + ↑c i 1 * A 1 1 * B 1 j =
+    B 0 j * c * A i 0 + B 1 j * c * A i 1
+EnergySpacing.lean:611:37: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+EnergySpacing.lean:616:26: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+EnergySpacing.lean:616:34: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+EnergySpacing.lean:620:27: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+EnergySpacing.lean:620:35: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+EnergySpacing.lean:624:17: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+EnergySpacing.lean:628:21: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+EnergySpacing.lean:633:20: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+EnergySpacing.lean:634:53: warning: This simp argument is unused:
+  zsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.trace, Matrix.diag, Fin.sum_univ_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+EnergySpacing.lean:634:67: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:634:67: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+EnergySpacing.lean:643:41: error: No goals to be solved
+EnergySpacing.lean:643:6: error: unsolved goals
+case pos
+b : Bool
+bs : List Bool
+ih : ∀ (j : ℕ), rawTransfer j bs = wordProduct (j % 2 == 0) (List.map (fun b => if b = true then zero else plus) bs)
+j : ℕ
+h : j % 2 = 0
+h' : (j + 1) % 2 = 1
+⊢ ((j + 1) % 2 == 0) = !j % 2 == 0
+EnergySpacing.lean:687:18: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:687:22: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:687:22: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+EnergySpacing.lean:701:14: error: Tactic `simp` failed with a nested error:
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+EnergySpacing.lean:717:27: error: Tactic `simp` failed with a nested error:
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+EnergySpacing.lean:743:21: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:743:25: warning: Unused tactic linter: `omega` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+EnergySpacing.lean:743:25: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+EnergySpacing.lean:753:54: error: unexpected token '+'; expected term
+EnergySpacing.lean:753:46: error: unexpected syntax
+  failed to pretty print term (use 'set_option pp.rawOnError true' for raw representation)
+EnergySpacing.lean:752:68: error: unsolved goals
+L r i : ℕ
+odd : Bool
+hi : i < 4
+hr : 1 ≤ r
+hL : 4 * (2 * r + 1) * (r + 4) ≤ L
+⊢ r < slot r i odd ∧ slot r i odd + r < L
+'PC3072Energy.block_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072Energy.blocks_trace_ne' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PC3072Energy.local_one_bit' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PC3072Energy.tower_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072Energy.raw_defect_replacement' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PC3072Energy.separated_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072Energy.extra_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072Energy.extra_extrapolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC3072Energy.periodic_energy_affine' depends on axioms: [propext, Classical.choice, Quot.sound]

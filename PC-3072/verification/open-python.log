@@ -1,0 +1,14 @@
+PASS left boundary span entries: 15
+PASS exact m=0 cancellation row identities (coefficient 2): 2
+PASS coefficient-1 failure witness: 1
+PASS local exact raised-space scalar equations: 704
+PASS required local rows match existing certificate: 22
+PASS exhaustive physical words, lengths 3..10: 88560
+PASS allowed support words among them: 60
+PASS additional long-chain paths, lengths 3..256: 3047
+PASS marked-minus derivations (incl. generated terms): 288247
+PASS marked-minus strictly decreasing steps: 392876
+PASS marked-minus terminal constraints: 288247
+PASS multi-zero derivations: 2744
+PASS zero-over-plus-pair rewrites: 16711
+No Lean verification or dimension calculation performed.
