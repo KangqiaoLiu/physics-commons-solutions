@@ -1,0 +1,12 @@
+V=4: all 16 words checked; Dicke leakage variance identities passed
+V=5: all 32 words checked; Dicke leakage variance identities passed
+V=6: all 64 words checked; Dicke leakage variance identities passed
+V=7: all 128 words checked; Dicke leakage variance identities passed
+V=8: all 256 words checked; Dicke leakage variance identities passed
+V=9: all 512 words checked; Dicke leakage variance identities passed
+V=10: all 1024 words checked; Dicke leakage variance identities passed
+V=11: all 2048 words checked; Dicke leakage variance identities passed
+V=12: all 4096 words checked; Dicke leakage variance identities passed
+V=13: all 8192 words checked; Dicke leakage variance identities passed
+V=14: all 16384 words checked; Dicke leakage variance identities passed
+32752 cyclic words passed; exact strong-field thresholds passed.

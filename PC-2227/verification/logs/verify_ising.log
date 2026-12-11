@@ -1,0 +1,16 @@
+V=5, h=-1 g=1, D0=8, D=4, W=0.787032, m=0.176302, rare(block basis)=0, D_eff=2.76972, log(D/D_eff)/V=0.0735096
+V=7, h=-1 g=1, D0=20, D=11, W=0.913515, m=0.109435, rare(block basis)=1, D_eff=6.39014, log(D/D_eff)/V=0.0775913
+V=9, h=-1 g=1, D0=60, D=33, W=0.847173, m=0.0499895, rare(block basis)=1, D_eff=10.8325, log(D/D_eff)/V=0.123773
+V=11, h=-1 g=1, D0=188, D=114, W=0.883942, m=0.0382949, rare(block basis)=2, D_eff=26.1442, log(D/D_eff)/V=0.13387
+V=13, h=-1 g=1, D0=632, D=394, W=0.892493, m=0.0282209, rare(block basis)=0, D_eff=77.3795, log(D/D_eff)/V=0.125202
+V=5, h=-1 g=3, D0=8, D=2, W=0.375894, m=0.0421087, rare(block basis)=0, D_eff=1.01167, log(D/D_eff)/V=0.136309
+V=7, h=-1 g=3, D0=20, D=5, W=0.332289, m=0.0265044, rare(block basis)=0, D_eff=1.12208, log(D/D_eff)/V=0.213465
+V=9, h=-1 g=3, D0=60, D=23, W=0.299587, m=0.0171433, rare(block basis)=0, D_eff=1.31402, log(D/D_eff)/V=0.318045
+V=11, h=-1 g=3, D0=188, D=66, W=0.459504, m=0.0177959, rare(block basis)=0, D_eff=2.50743, log(D/D_eff)/V=0.297309
+V=13, h=-1 g=3, D0=632, D=224, W=0.464363, m=0.0127558, rare(block basis)=0, D_eff=3.4202, log(D/D_eff)/V=0.321688
+V=5, h=-1 g=8, D0=8, D=0; finite-volume nonemptiness not guaranteed
+V=7, h=-1 g=8, D0=20, D=0; finite-volume nonemptiness not guaranteed
+V=9, h=-1 g=8, D0=60, D=2, W=0.209242, m=0.0104488, rare(block basis)=0, D_eff=1.0009, log(D/D_eff)/V=0.0769168
+V=11, h=-1 g=8, D0=188, D=8, W=0.225252, m=0.00101614, rare(block basis)=0, D_eff=1.64153, log(D/D_eff)/V=0.143983
+V=13, h=-1 g=8, D0=632, D=47, W=0.219061, m=0.00508131, rare(block basis)=0, D_eff=2.24899, log(D/D_eff)/V=0.233821
+All finite-size Ising checks passed. Approximate diagonalization: no asymptotic claim and no Lean verdict.

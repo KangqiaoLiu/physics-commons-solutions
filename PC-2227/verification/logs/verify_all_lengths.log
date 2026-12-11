@@ -1,0 +1,19 @@
+R=0.804270018708, F=0.823036611361, rarity rate=0.968494846945, small-mode fraction=0.039610542680, positive/negative flip fractions=0.294269365049/0.278474510697
+L= 2: D0=      4, D=      4, D_eff=    4, atyp=   2, min supported energy separation=6.2499e-02
+L= 3: D0=      8, D=      8, D_eff=    8, atyp=   2, min supported energy separation=9.3788e-02
+L= 4: D0=     20, D=     20, D_eff=   16, atyp=   2, min supported energy separation=3.7091e-05
+L= 5: D0=     52, D=     52, D_eff=   32, atyp=   2, min supported energy separation=1.7538e-02
+L= 6: D0=    160, D=    160, D_eff=   64, atyp=   2, min supported energy separation=2.2616e-07
+L= 7: D0=    492, D=    492, D_eff=  128, atyp=   2, min supported energy separation=1.4340e-03
+L= 8: D0=   1620, D=   1618, D_eff=  254, atyp=   2, min supported energy separation=1.0844e-07
+L= 9: D0=   5408, D=   5404, D_eff=  508, atyp=   2, min supported energy separation=8.6310e-05
+L=10: D0=  18504, D=  18496, D_eff= 1016, atyp=   2, min supported energy separation=9.0619e-08
+L=11: D0=  64132, D=  64120, D_eff= 2036, atyp=   2, min supported energy separation=6.1978e-05
+L=  100: atypical witness E=-0.652574039, Q/L=0.958788624, flips=2
+L=  101: atypical witness E=-0.557877084, Q/L=0.952800807, flips=2
+L=  256: atypical witness E=-0.368622264, Q/L=0.965172251, flips=4
+L=  360: atypical witness E=-0.943413451, Q/L=0.962987689, flips=6
+L= 1000: atypical witness E=-0.712886009, Q/L=0.967600750, flips=15
+L= 1009: atypical witness E=-0.511361598, Q/L=0.967575799, flips=15
+L=10000: atypical witness E=-0.257287176, Q/L=0.968713795, flips=144
+L=10007: atypical witness E=-0.091026010, Q/L=0.968732892, flips=144

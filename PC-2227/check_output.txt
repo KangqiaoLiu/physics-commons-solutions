@@ -1,0 +1,4 @@
+Official PC-2227 checker: NOT RUN.
+The registered Lean target is the tilted-field Ising chain. The main written proof uses a different fixed two-orbital model, and the Ising contribution is partial. No candidate Solution.lean for the registered theorem is claimed or supplied.
+
+Independent verification programs were rerun successfully (exit code 0) on 2026-12-11. See verification/logs/ and verification/run_all.sh. These are not official checker verdicts.
