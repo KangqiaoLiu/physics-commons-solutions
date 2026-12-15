@@ -1,0 +1,19 @@
+2026-12-15T10:22:26.090838+00:00
+Python 3.13.5 mpmath 1.3.0 sympy 1.14.0 scipy 1.17.0
+exact symbolic checks: forward determinant difference; two complement endpoints; h inverse symmetry and derivative
+B N eta parallel_upper forward reverse max_abs_difference
+Gaussian 0.01 0.00390625 0.25 0.001110887408 0.009958506526 0.01025420425 2.21085915e-73
+Gaussian 1.0e-6 3.0 0.99999 34.25284886 43.69504836 301.6742981 1.155178646e-66
+Gaussian 10000.0 1000.0 1.0e-5 9.999000105e-7 1.000449803e-6 1.000449804e-6 1.46685107e-72
+Gaussian 1.0e-10 1.0e-8 0.5 6.931471805e-9 2.087669225e-7 2.126298671e-7 7.099745085e-72
+Gaussian 10000.0 1.0e-8 0.3 2.999745022e-13 5.525686211e-12 5.525695209e-12 5.581483041e-69
+Gaussian 1.0 3.0 0.9999999 2.079441242 2.419239364 3.387561395 0.0
+exact rational last-slot count check: 36 combinations
+classical illustration 2000 last slot means 0.51539736 22.427035 conditional tail rate lower bound 0.13636363636363635
+classical illustration 8000 last slot means 0.0046380359 1.6918799 conditional tail rate lower bound 0.13636363636363635
+classical illustration 32000 last slot means 2.4553913e-08 0.010500778 conditional tail rate lower bound 0.13636363636363635
+classical illustration 128000 last slot means 3.0266228e-19 9.6952279e-08 conditional tail rate lower bound 0.13636363636363635
+classical illustration 512000 last slot means 6.2518734e-41 1.2483247e-18 conditional tail rate lower bound 0.13636363636363635
+No finite-n budget asserted at small lengths; the admissible fallback there is vacuum.
+PASS. Only symbolic/finite diagnostics, not a machine verification of the theorem.
+2026-12-15T10:22:28.883284+00:00
