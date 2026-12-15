@@ -1,0 +1,44 @@
+UTC replay start: 2026-12-15T14:38:08Z
+python3 -I -B -u code/stacking_replay.py
+Python 3.12.16 NumPy 2.3.5
+exact signed-node profiles, K 1 : 25
+exact signed-node profiles, K 2 : 125
+exact profile count: 150
+cut-gauge Fourier columns (doublets): 228 max residual 1.57e-15
+full-sector CAR (2, 1, 1) K 1 m 1 configurations 70 one-hole states 16 predicted W -8
+full-sector CAR (1, 1, 1) K 2 m 1 configurations 6 one-hole states 4 predicted W 0
+full-sector CAR (2, 1, 1) K 2 m 2 configurations 12870 one-hole states 64 predicted W 16
+total full-charge configuration checks 12946
+m=2 interpolating kernel residual 4.091e-18
+python3 -I -B -u code/charges.py
+3.12.16
+profile all-sector certificates (exact): small-j imbalance 294399/320000 large q per particle 614399/1280000 large j at j=3 332797/640000
+boundary all-sector periodic certificates (exact): q<=3j, j>=1 469/100 q>3j imbalance per particle 5419/300 vacuum 399/4
+explicit integer occupation cross-checks 58080
+python3 -I -B -u code/surface_bounds.py
+Bloch singular squares (unperturbed): 1 25
+j>=1 margin at zero: 249/25 ; K>=1 residual/K: 971/100
+selected: 20 unused separation: 9
+selected: 31 unused separation: 11
+critical forbidden-side residual > 137/10000
+uniform scaled forbidden-side residual > 3/1000
+sufficient perturbation bound for stated proof: 3/4000
+python3 -I -B -u code/surface_replay.py
+Python 3.12.16 NumPy 2.3.5 SciPy 1.17.0
+full physical CAR replay (1, 1, 1) d+ basis 120 nonzero CAR terms 296 critical dimension 6 exact Gaussian denominator 11050 periodic min distance 1.5947437937
+full physical CAR replay (1, 1, 1) d- basis 120 nonzero CAR terms 296 critical dimension 6 exact Gaussian denominator 11050 periodic min distance 1.5947437937
+full physical CAR replay (1, 1, 2) d+ basis 15504 nonzero CAR terms 79352 critical dimension 12 exact Gaussian denominator 11050 periodic min distance 1.3271784744
+full physical CAR replay (1, 1, 2) d- basis 15504 nonzero CAR terms 79352 critical dimension 12 exact Gaussian denominator 11050 periodic min distance 1.3271784744
+full physical CAR replay (2, 1, 1) d+ basis 15504 nonzero CAR terms 87712 critical dimension 20 exact Gaussian denominator 11050 periodic min distance 1.3686487749
+full physical CAR replay (2, 1, 1) d- basis 15504 nonzero CAR terms 87712 critical dimension 20 exact Gaussian denominator 11050 periodic min distance 1.3686487749
+half-cylinder finite-support lower check orientation 1 samples 64 min singular 0.097648590 uniform analytic lower 0.013733624
+half-cylinder finite-support lower check orientation -1 samples 64 min singular 0.097648590 uniform analytic lower 0.013733624
+numerical stable-line Chern cut gauge (1, 1) n 1 orientation 1 E 0 mesh 71 Chern 1 min link determinant 0.9961114502
+numerical stable-line Chern cut gauge (1, 1) n 1 orientation -1 E 0 mesh 71 Chern -1 min link determinant 0.9961114502
+numerical stable-line Chern cut gauge (2, 3) n 1 orientation 1 E (0.1+0.07j) mesh 59 Chern 1 min link determinant 0.9972977461
+numerical stable-line Chern cut gauge (2, 3) n 1 orientation -1 E (0.1+0.07j) mesh 59 Chern -1 min link determinant 0.9972977461
+numerical stable-line Chern cut gauge (2, 1) n -2 orientation 1 E (-0-0.09j) mesh 81 Chern -2 min link determinant 0.9941181916
+numerical stable-line Chern cut gauge (2, 1) n -2 orientation -1 E (-0-0.09j) mesh 81 Chern 2 min link determinant 0.9941181916
+Independent checks completed; none substituted for the infinite-volume proof.
+UTC replay end: 2026-12-15T14:38:20Z
+Exit code: 0

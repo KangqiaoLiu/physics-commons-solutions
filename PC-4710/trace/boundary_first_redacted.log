@@ -1,0 +1,20 @@
+Tue Dec 15 09:46:56 UTC 2026
+26580343b20075346e986cc37ebe06b1b4c1e00b1f3c204aed23530aaa49af1e  verify/replay_boundary_channels.py
+Python 3.12.16 NumPy 2.3.5 SciPy 1.17.0
+Exact finite Fock-layer checks (floating hopping/phase; combinatorial sectors exact)
+layers 1 basis 56 conserved nonzero transitions 138 critical block max residual 0.0 min actual periodic many-body energy distance 1.0023011186056512
+layers 2 basis 4368 conserved nonzero transitions 18704 critical block max residual 0.0 min actual periodic many-body energy distance 0.9989050711860801
+Analytic uniform right lower bound on unit vectors 0.013733624141548589
+layers 2 rectangular finite-support min singular 0.1 ordinary finite slab at E=0 0
+layers 4 rectangular finite-support min singular 0.0937717859437 ordinary finite slab at E=0 0
+layers 8 rectangular finite-support min singular 0.0936957002919 ordinary finite slab at E=0 0
+layers 16 rectangular finite-support min singular 0.0936956990397 ordinary finite slab at E=0 0
+layers 32 rectangular finite-support min singular 0.0936956990397 ordinary finite slab at E=0 0
+Chern diagnostics from exponentially truncated exact half-line frames (not slab eigenvectors)
+Traceback (most recent call last):
+  File "replay_boundary_channels.py", line 251, in <module>
+    main()
+  File "replay_boundary_channels.py", line 245, in main
+    assert abs(abs(val)-abs(n))<1e-8 and res<1e-10
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
