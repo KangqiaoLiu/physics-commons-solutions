@@ -10,3 +10,7 @@ Research materials and reproducible results contributed to [Physics Commons](htt
 - [PC-3072](PC-3072/): Single-lift decomposition of local Hamiltonians in the AKLT scar algebras (analytical proof and Lean formalization).
 
 - [PC-2227](PC-2227/): Exponential effective dimension and atypical-state bounds in a fixed two-orbital quench (partial result).
+
+- [PC-3070](PC-3070/): Exact static quadratic transport representation through a trajectory-level kinetic observable and thermodynamic dissipation (full written solution).
+
+- [PC-385](PC-385/): Exact optimal adaptive symmetric error exponent for quantum illumination and strict separation from parallel strategies (full written solution).
