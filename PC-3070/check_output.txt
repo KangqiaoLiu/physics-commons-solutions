@@ -1,0 +1,1 @@
+No official checker run for this contribution. The registered PC-3070 Lean statement concerns a different, negative flux-law result. The affirmative theorem in submission/proof.md is submitted for written scientific review. verify.log contains independently rerun numerical diagnostics, not a checker verdict.
