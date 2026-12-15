@@ -1,0 +1,5 @@
+# Third-party notices
+
+The two text files here are reproduced verbatim from the third-party notices accompanying [KitaKen1/riesz-energy-spheres](https://github.com/KitaKen1/riesz-energy-spheres/tree/d539850b0e90165c6a51d5e01f88c71dce2f69ea/lean/third_party). Their descriptions of which materials that project included or changed refer to that upstream distribution. This solution adapts its sphere geometry, comparisons, Fourier and lattice arguments as identified in the source. It also adapts the [Eisenstein ring](https://github.com/KitaKen1/erdos-979-k3/blob/70c6c8532ed03657689cad654ff9753d131353cd/lean/K3Lean/EisensteinRing.lean) from KitaKen1/erdos-979-k3.
+
+The planar Gaussian theorem is adapted directly from [OpenAI/math](https://github.com/openai/math/tree/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/OAI/Analysis/Triangular). Its proof of `OAI.AtomicTriangular.sharp_gaussian_minorants` is incorporated with modified numerical certificates, dependencies, and source layout; details are in [the planar record](../trace/WITNESS_TRAJECTORY.md). The [Apache 2.0 license](../LICENSE) accompanies the sources.

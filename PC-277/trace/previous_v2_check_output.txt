@@ -1,0 +1,1 @@
+{"valid": false, "level": null, "milestone": null, "score": null, "message": "accepted 0/2: []; time all:1800s; rejected ['PC000277.cglmp_fourier_optimal', 'PC000277.cglmp_fourier_rigid']; first rejection [PC000277.cglmp_fourier_optimal]: timeout"}

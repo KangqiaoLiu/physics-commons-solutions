@@ -1,0 +1,15 @@
+queued_utc 2026-12-15T21:02:05.054+00:00
+lock_start_utc 2026-12-15T21:02:05.054+00:00
+verified_exact_source_sha256 438d6f8d9f1e6c6da262ffc5b340c278caea5ad5ca04c40074aa4cd6eb65bd02
+original_interrupted_solution_olean_sha256 0c117ca12db352e9e5fe088124279cd79040455ba57bd343c73be872c085ed95
+actual_original_solution_export_sha256 2aad09bb035363572d10a7bbbeea8bef4d28e699248e7c494ad39988d37557a2 size_bytes 559290993 last_write_utc 2026-12-15T20:44:45.773+00:00
+actual_original_reference_export_sha256 27669ab3960565b12086e5b8dbc38d05d3dc372c1689417550bd76aedf636ae6 size_bytes 172948631
+actual_original_kernel_handoff_config_sha256 6de24fa5e0f54c204ddaa0feb0b321cd95122e3d02be2a2402abd58363462c3c original_handoff_utc 2026-12-15T20:45:12.809+00:00
+original_comparator_allowlist ["propext", "Quot.sound", "Classical.choice"]
+original_pinned_kernel_binary_sha256 12c38901cdbfab178f1bf6145dd30012e9a3b2c11ca695292a5884fa3cbaddb6
+Independent continuation after executor detachment; no recompile, no rebuild/export or new comparator, no checker.py invocation, no original verdict is inferred.
+the pinned standard kernel command is leanchecker --silent --from-export [exact original generated export]; only its mount path changes
+kernel_process_start_utc 2026-12-15T21:02:05.913+00:00 independent_duration_cap_seconds 1980
+kernel_process_end_utc 2026-12-15T21:26:31.826+00:00
+{"kind": "direct_pinned_Lean_kernel_resume", "exact_export_sha256": "2aad09bb035363572d10a7bbbeea8bef4d28e699248e7c494ad39988d37557a2", "source_sha256": "438d6f8d9f1e6c6da262ffc5b340c278caea5ad5ca04c40074aa4cd6eb65bd02", "raw_process_exit": 0, "termination": "process_exit", "separate_cap_s": 1980, "wall_s": 1465.9132347809973, "user_s": 1398.996647, "sys_s": 61.755111, "max_rss_kib": 3529060, "full_original_checker_completed": false}
+postflight_exact_export_and_source_unchanged

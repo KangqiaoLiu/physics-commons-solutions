@@ -1,0 +1,13 @@
+source sha256 c07876359ccfa4ac636d4afd1e53991aab3d374ae8c9a25ef4a98e5e27782bf7
+physical generator and signed coordinate maps agree
+F nominal exponential error numerator over 10^60: 9977458913922973
+G nominal exponential error numerator over 10^60: 26566496346851352
+trial lo angle 0 numerator over 10^60: -199243488025243316517834620240686
+trial hi angle 0 numerator over 10^60: 69793689155555318087270262523266
+trial 0 angle 0 numerator over 10^60: -64724899434843999215282178789561
+upper bound on second-derivative energy dX0 <= 29107 /1000
+upper bound on second-derivative energy Y0 <= 26965 /1000
+nominal power norm numerator over 10^60: 229748072670360915780489236257123655744464163329084083593305
+independent propagated error numerator over 10^60: 498582735318501507930567582647227264484492387769280522012
+checked 70 matrix and 11 column products
+finite inequalities passed; ||B^256|| <= 1/4+1/250 < 1

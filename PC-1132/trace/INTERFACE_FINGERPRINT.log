@@ -1,0 +1,6 @@
+Schwarz CriticalRiesz.UnitSphere ConstantInfo=true type=true value=true
+Schwarz CriticalRiesz.orderedEnergy ConstantInfo=true type=true value=true
+Schwarz CriticalRiesz.minimalEnergy ConstantInfo=true type=true value=true
+Schwarz CriticalRiesz.normalizedEnergy ConstantInfo=true type=true value=true
+Schwarz CriticalRiesz.conjecturedConstant ConstantInfo=true type=true value=true
+Schwarz Tendsto hypothesis type exact=true; all five definition bodies exact=true

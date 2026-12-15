@@ -1,0 +1,33 @@
+{
+  "purpose": "Direct, isolated Lean authoring run. This is not the official verifier.",
+  "status": "success",
+  "exit_code": 0,
+  "solution_sha256": "27be0494f0505261b6396ec78e94e314d633109589674784d3a34d51f7b171bc",
+  "solution_bytes": 1660249,
+  "solution_lines": 36964,
+  "proof_sha256": "a3c19cec81e574ed2b1405bfee04c20b3a8dfea9ce5ff4fc6424ee07cb4102c9",
+  "authoring_log_sha256": "91e3abb3b5a5492f5bd85fa15c34d53fc9799306ef4e01f2f635b4c96265b7df",
+  "authoring_sampler_sha256": "ef545f83637d713d638f1150e08f6884abce274f5d499f97893eecc2793571e6",
+  "verifier": "not evaluated by this run",
+  "command": "lean -j1 Solution.lean",
+  "lean": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "start_utc": "2026-12-15T14:58:49Z",
+  "end_utc": "2026-12-15T15:14:06Z",
+  "wall_seconds": 916.59,
+  "peak_rss_kib": 7253736,
+  "sampled_peak_anon_kib": 2919596,
+  "sampled_min_available_kib": 5725920,
+  "axiom_reports": {
+    "PC000277.cglmp_fourier_optimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PC000277.cglmp_fourier_rigid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

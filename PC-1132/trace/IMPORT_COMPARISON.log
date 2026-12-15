@@ -1,0 +1,11 @@
+queuedUTC 2026-12-15T19:48:42Z additional ['BernsteinCases', 'SchwartzA', 'WaveProperties']
+startedUTC 2026-12-15T19:48:42Z
+source WaveProperties 1b84024d09510c5a343aada91c82e699a14a1f465179b221ecbdec98c1add642
+WaveProperties {'runtime_record': True, 'start': '2026-12-15T19:48:42Z', 'end': '2026-12-15T19:48:49Z', 'wall_s': 7.219178405001003, 'rss_kib': 3483020, 'user_s': 4.066895, 'sys_s': 1.698039, 'rc': 0}
+source BernsteinCases 78a30b1ab1746c59d7f95e5ed2e91ba02848753870c821339e35a24fbc3c5d88
+BernsteinCases {'runtime_record': True, 'start': '2026-12-15T19:48:49Z', 'end': '2026-12-15T19:48:55Z', 'wall_s': 6.334821066000586, 'rss_kib': 3493312, 'user_s': 6.026926, 'sys_s': 0.819437, 'rc': 0}
+source SchwartzA_umbrella a5232beb94d7a29d1c544b7114ad944714284edb2fece2a800e741438e2426fc
+SchwartzA_umbrella {'runtime_record': True, 'start': '2026-12-15T19:48:55Z', 'end': '2026-12-15T19:49:20Z', 'wall_s': 24.30455761200028, 'rss_kib': 6884704, 'user_s': 21.037469, 'sys_s': 3.615957, 'rc': 0}
+source SchwartzA_narrow 534e1f5e5432e8aec6e2b25fbf52c0fa2e826d0e85dc90bb7b1414501093aae9
+SchwartzA_narrow {'runtime_record': True, 'start': '2026-12-15T19:49:20Z', 'end': '2026-12-15T19:49:29Z', 'wall_s': 9.495654485001069, 'rss_kib': 3958884, 'user_s': 14.575438, 'sys_s': 0.901513, 'rc': 0}
+2026-12-15T19:49:29Z PASS compatibility of entire original SchwartzA module under listed import cover {"narrow": {"runtime_record": true, "start": "2026-12-15T19:49:20Z", "end": "2026-12-15T19:49:29Z", "wall_s": 9.495654485001069, "rss_kib": 3958884, "user_s": 14.575438, "sys_s": 0.901513, "rc": 0}, "umbrella": {"runtime_record": true, "start": "2026-12-15T19:48:55Z", "end": "2026-12-15T19:49:20Z", "wall_s": 24.30455761200028, "rss_kib": 6884704, "user_s": 21.037469, "sys_s": 3.615957, "rc": 0}, "additional": [{"runtime_record": true, "start": "2026-12-15T19:48:42Z", "end": "2026-12-15T19:48:49Z", "wall_s": 7.219178405001003, "rss_kib": 3483020, "user_s": 4.066895, "sys_s": 1.698039, "rc": 0}, {"runtime_record": true, "start": "2026-12-15T19:48:49Z", "end": "2026-12-15T19:48:55Z", "wall_s": 6.334821066000586, "rss_kib": 3493312, "user_s": 6.026926, "sys_s": 0.819437, "rc": 0}], "delta_s": -14.808903126999212}

@@ -1,0 +1,11 @@
+# Notation in the proof
+
+- $x_i$ are distinct points on the unit round sphere. $d$ measures distance through the ambient space, and $\sigma$ is surface area, of total mass $4\pi$.
+- $N$ is the number of points, $E_N(x)$ the sum over all ordered distinct pairs, and $M_N$ its infimum. All logarithms are natural.
+- $b=\sqrt3/2$ is the area of the unscaled triangular parallelogram. $\Lambda$ has area one per lattice point, $P$ is its centered fundamental cell, and $\Lambda^*$ is the integer-pairing dual.
+- $S(r)$ is the off-origin lattice sum with a strict cutoff in length; $H$ is its finite part. $K(T)$ is the exponentially regularized sum, with $T$ the point at which the Gaussian integral is split.
+- $\Phi_c$ maps a tangent plane at a unit vector $c$ to the sphere by radial projection. In the upper bound $u$ is the cap radius, $W=1+4u$ bounds the chart distortion, $a$ is the lattice spacing, $\delta$ a seam margin, and $r_0$ the exclusion radius for the area integral.
+- $R=\sqrt{N/(4\pi)}$ sets the planar length scale in the lower bound. $G_N(t)$ is the ordered Gaussian sum per point at parameter $t>0$, excluding the diagonal. $\Theta(t)$ is the corresponding planar lattice sum without the origin.
+- $f$ is the Gaussian minorant at $\alpha=t/\pi$, with Fourier transform $\widehat f$ in the $2\pi$ convention and total mass $m$. In the lower comparison $u$ is held fixed while $N$ grows. $I_c$ indexes the cap, $p_i$ are lifted points, $D$ is the enlarged tangent disk, $A_R$ its scaled convolution with $f$, and $B_R$ the integral of that convolution over $D$.
+- $Z(s)$ is the lattice zeta series, $\chi$ the odd mod-three character, $L(s,\chi)$ its Dirichlet function, $\zeta(s)$ Riemann's zeta function, and $\omega$ a primitive cube root of unity. $\Gamma$ is the Gamma function, $\psi$ its logarithmic derivative, and $\gamma$ Euler's constant. The notation $\zeta(s,a)$ refers to the Hurwitz zeta function; $\gamma_1(a)$ is its first generalized Stieltjes constant.
+- In the planar guide, $g_\alpha(p)=e^{-\pi\alpha|p|^2}$ and $f_\alpha=f$ specify the Gaussian and its minorant at $\alpha=t/\pi$. The scaled squared radius is $\xi=b|p|^2$, and $z=[\pi(\alpha/b-17/50)]^{-1}$ parametrizes the interpolation data for $\alpha\ge1$.

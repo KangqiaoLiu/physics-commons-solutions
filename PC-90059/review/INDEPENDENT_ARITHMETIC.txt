@@ -1,0 +1,49 @@
+UTC start 2026-12-15T16:41:29+00:00
+generator inf norm 60.416 wait max 5604838050667372529585849367/20000000000000000000000000000
+e^tL row error at center 6.628254E-101 preconditioner norm 9.9645065643
+bracket uniform contraction bound 6.6348785111E-24 root coordinate limits -1.9924348803E-28 6.9793689156E-29
+uniform errors X,Y,V: 4.1471855564E-24 3.1456971045E-23 4.1471855564E-24
+threshold 0.044872851614 0.044872851614
+energy of acceleration push 29.106894029
+energy of acceleration wait 26.964015902
+moving hit, guard 0 normal component 0.30088324304 projector error 7.5130137103E-20
+moving hit, guard 3 normal component -0.13741476332 projector error 1.1537435590E-20
+power 1 nominal row norm 10.404033403 error 9.3141503795E-18
+power 2 nominal row norm 12.088596525 error 1.9380946334E-16
+power 4 nominal row norm 10.123423558 error 4.6857688101E-15
+power 8 nominal row norm 10.448841899 error 9.4872044722E-14
+power 16 nominal row norm 10.059674105 error 1.9826059919E-12
+power 32 nominal row norm 6.1180718068 error 3.9888740316E-11
+power 64 nominal row norm 4.8375890513 error 4.8808435507E-10
+power 128 nominal row norm 1.9978171669 error 4.7223030647E-9
+power 256 nominal row norm 0.22974807267 error 1.8868596282E-8
+input SHA-256 c07876359ccfa4ac636d4afd1e53991aab3d374ae8c9a25ef4a98e5e27782bf7
+generator max possible discrepancy 0
+forward max possible discrepancy 0
+backward max possible discrepancy 0
+Fp12 max possible discrepancy 5.0373854396E-60
+Gp12 max possible discrepancy 4.8218908973E-60
+inverse max possible discrepancy 4.8714898608E-60
+Xlo max possible discrepancy 2.9408505329E-54
+Xhi max possible discrepancy 2.9408501592E-54
+X0 max possible discrepancy 4.1471855564E-24
+Y0 max possible discrepancy 3.1456971045E-23
+V0 max possible discrepancy 4.1471855564E-24
+centeredY max possible discrepancy 3.1456971045E-23
+fPush max possible discrepancy 1.9005043627E-21
+fWait max possible discrepancy 2.5055636257E-22
+uPush max possible discrepancy 7.5130137103E-20
+uWait max possible discrepancy 1.1537435590E-20
+pushMat max possible discrepancy 5.6987239065E-19
+waitMat max possible discrepancy 8.3016822551E-20
+bothMat max possible discrepancy 9.3141503795E-18
+power table 1 center difference 5.9887462333E-60
+power table 2 center difference 5.3525289792E-60
+power table 4 center difference 4.8851762400E-60
+power table 8 center difference 4.8035588178E-60
+power table 16 center difference 5.0227573585E-60
+power table 32 center difference 4.4018446823E-60
+power table 64 center difference 5.3786793730E-60
+power table 128 center difference 4.9400280874E-60
+power table 256 center difference 5.2929244140E-60
+PASS: root, seed, incoming velocities, derivative powers, and literal consistency; UTC end 2026-12-15T16:41:29+00:00

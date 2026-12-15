@@ -1,0 +1,6 @@
+2026-12-15T21:28:03Z read-only phase watcher, polling max 5s; all actual proof and checker stdout inherited
+2026-12-15T21:28:03Z +0.00s (no marker in sample)
+2026-12-15T21:28:08Z +5.00s authentic-temporary-project
+2026-12-15T21:29:13Z +70.02s Challenge.olean exists, authentic-temporary-project
+2026-12-15T21:54:49Z +1605.84s Challenge.olean exists, Solution.olean exists, authentic-temporary-project
+2026-12-15T22:20:41Z +3157.71s outer runner exit 0

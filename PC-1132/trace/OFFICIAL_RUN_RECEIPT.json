@@ -1,0 +1,31 @@
+{
+  "task": "PC-1132",
+  "finish_recorded_utc": "2026-12-15T22:21:04Z",
+  "source_sha256": "438d6f8d9f1e6c6da262ffc5b340c278caea5ad5ca04c40074aa4cd6eb65bd02",
+  "source_bytes": 1651017,
+  "original_checker_sha256": "3795ecb1cb03700ec706370aa5f0b912bae6165a41a9fc7789e270b157a6cdbb",
+  "original_challenge_sha256": "293f7848eb06b3d9df34fb3dfa2438d662469e28ebc930863527d657c3bd2aac",
+  "lean": "4.35.0 eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "utc_start": "2026-12-15T21:28:03Z",
+  "utc_end": "2026-12-15T22:20:41Z",
+  "status": "local exact original checker passed L4 at 3600 s setting",
+  "mode": "extended3600",
+  "first_checker_timeout_s": 3600,
+  "standard_first_checker_timeout_s": 1800,
+  "original_verifier_stdout_verdict": {
+    "valid": true,
+    "level": "A",
+    "milestone": "L4",
+    "score": 1,
+    "message": "accepted 1/1: ['criticalRieszSecondOrderLimit']; time all:3157s"
+  },
+  "phase_marker_max_poll_s": 5,
+  "comparator_elapsed_s_reported_rounded": 3157,
+  "runner_exit": 0,
+  "measured_process_cost_s": {
+    "launcher": 3157.746,
+    "user": 2980.014,
+    "system": 213.999
+  }
+}

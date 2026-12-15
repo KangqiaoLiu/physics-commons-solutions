@@ -1,0 +1,22 @@
+queuedUTC 2026-12-15T19:43:21Z
+startedUTC 2026-12-15T19:43:21Z
+OAI.Analysis.Triangular.Basic {'runtime_record': True, 'start': '2026-12-15T19:43:21Z', 'end': '2026-12-15T19:43:35Z', 'wall_s': 14.444324694999523, 'rss_kib': 3481244, 'user_s': 5.538994, 'sys_s': 2.801204, 'rc': 0}
+UpstreamIntervalExcerpt {'runtime_record': True, 'start': '2026-12-15T19:43:35Z', 'end': '2026-12-15T19:43:41Z', 'wall_s': 5.738433663000251, 'rss_kib': 3569144, 'user_s': 7.498244, 'sys_s': 0.948368, 'rc': 0}
+CompactRounding {'runtime_record': True, 'start': '2026-12-15T19:43:41Z', 'end': '2026-12-15T19:43:44Z', 'wall_s': 2.477710057999502, 'rss_kib': 3474636, 'user_s': 1.691867, 'sys_s': 0.760915, 'rc': 0}
+WavePrelude {'runtime_record': True, 'start': '2026-12-15T19:43:44Z', 'end': '2026-12-15T19:43:47Z', 'wall_s': 3.423083786999996, 'rss_kib': 3528880, 'user_s': 3.922903, 'sys_s': 0.705055, 'rc': 0}
+WavePhase {'runtime_record': True, 'start': '2026-12-15T19:43:47Z', 'end': '2026-12-15T19:43:57Z', 'wall_s': 9.962024422000468, 'rss_kib': 3694256, 'user_s': 9.666169, 'sys_s': 1.270446, 'rc': 0}
+WavePolynomial {'runtime_record': True, 'start': '2026-12-15T19:43:57Z', 'end': '2026-12-15T19:44:16Z', 'wall_s': 19.33961974900012, 'rss_kib': 3923032, 'user_s': 18.472562, 'sys_s': 1.236007, 'rc': 0}
+BernsteinCore {'runtime_record': True, 'start': '2026-12-15T19:44:17Z', 'end': '2026-12-15T19:44:22Z', 'wall_s': 5.529986863999511, 'rss_kib': 3560556, 'user_s': 7.05333, 'sys_s': 0.831877, 'rc': 0}
+WaveDerivatives {'runtime_record': True, 'start': '2026-12-15T19:44:22Z', 'end': '2026-12-15T19:44:48Z', 'wall_s': 25.972896310999204, 'rss_kib': 3824108, 'user_s': 26.509108, 'sys_s': 2.4954, 'rc': 0}
+JetAnchor {'runtime_record': True, 'start': '2026-12-15T19:44:48Z', 'end': '2026-12-15T19:45:14Z', 'wall_s': 25.92310644799909, 'rss_kib': 5740192, 'user_s': 22.058088, 'sys_s': 4.025791, 'rc': 0}
+JetData {'runtime_record': True, 'start': '2026-12-15T19:45:14Z', 'end': '2026-12-15T19:45:18Z', 'wall_s': 4.084061503999692, 'rss_kib': 3570228, 'user_s': 4.056728, 'sys_s': 0.7587579999999999, 'rc': 0}
+JetBound00 {'runtime_record': True, 'start': '2026-12-15T19:45:18Z', 'end': '2026-12-15T19:45:36Z', 'wall_s': 17.490582300000824, 'rss_kib': 3792476, 'user_s': 16.384676, 'sys_s': 1.132176, 'rc': 0}
+JetBound01 {'runtime_record': True, 'start': '2026-12-15T19:45:36Z', 'end': '2026-12-15T19:46:07Z', 'wall_s': 31.32664142199974, 'rss_kib': 3974944, 'user_s': 29.882029, 'sys_s': 1.423907, 'rc': 0}
+JetBound10 {'runtime_record': True, 'start': '2026-12-15T19:46:07Z', 'end': '2026-12-15T19:46:25Z', 'wall_s': 17.886548378999578, 'rss_kib': 3792664, 'user_s': 16.775864, 'sys_s': 1.111783, 'rc': 0}
+JetBound11 {'runtime_record': True, 'start': '2026-12-15T19:46:25Z', 'end': '2026-12-15T19:47:01Z', 'wall_s': 35.70992117700007, 'rss_kib': 3980140, 'user_s': 32.797948, 'sys_s': 2.880643, 'rc': 0}
+WaveColumns {'runtime_record': True, 'start': '2026-12-15T19:47:01Z', 'end': '2026-12-15T19:47:10Z', 'wall_s': 9.311056917000315, 'rss_kib': 3641580, 'user_s': 9.644043, 'sys_s': 0.9806389999999999, 'rc': 0}
+FullJet {'runtime_record': True, 'start': '2026-12-15T19:47:10Z', 'end': '2026-12-15T19:47:13Z', 'wall_s': 2.6236034409994318, 'rss_kib': 3543344, 'user_s': 2.282633, 'sys_s': 0.595954, 'rc': 0}
+IntegerBlocks {'runtime_record': True, 'start': '2026-12-15T19:47:13Z', 'end': '2026-12-15T19:47:15Z', 'wall_s': 1.8729861339998024, 'rss_kib': 1916732, 'user_s': 1.696927, 'sys_s': 0.467615, 'rc': 0}
+baseline {'runtime_record': True, 'start': '2026-12-15T19:47:15Z', 'end': '2026-12-15T19:47:56Z', 'wall_s': 41.376327862000835, 'rss_kib': 6583200, 'user_s': 37.756965, 'sys_s': 4.001847, 'rc': 0}
+memo {'runtime_record': True, 'start': '2026-12-15T19:47:56Z', 'end': '2026-12-15T19:48:34Z', 'wall_s': 37.6885122879994, 'rss_kib': 6329492, 'user_s': 36.521126, 'sys_s': 1.588648, 'rc': 0}
+2026-12-15T19:48:34Z {"baseline": {"runtime_record": true, "start": "2026-12-15T19:47:15Z", "end": "2026-12-15T19:47:56Z", "wall_s": 41.376327862000835, "rss_kib": 6583200, "user_s": 37.756965, "sys_s": 4.001847, "rc": 0}, "memo": {"runtime_record": true, "start": "2026-12-15T19:47:56Z", "end": "2026-12-15T19:48:34Z", "wall_s": 37.6885122879994, "rss_kib": 6329492, "user_s": 36.521126, "sys_s": 1.588648, "rc": 0}, "wall_change_s": -3.6878155740014336, "details": "Two FastJet modules and a common prerequisite closure; no full Lean checker replay."}
