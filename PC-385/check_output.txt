@@ -1,0 +1,1 @@
+No official checker run for this contribution. The registered PC-385 Lean statement is an existential single-point adaptive separation, not the full all-parameter optimal symmetric error exponent. The complete new theorem in submission/proof.md is submitted for written scientific review. verify.log records symbolic and numerical diagnostics, not a checker verdict.
