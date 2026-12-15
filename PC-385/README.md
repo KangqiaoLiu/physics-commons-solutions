@@ -18,4 +18,4 @@ Reproduce with Python 3:
 
 Main references: [De Palma and Borregaard](https://arxiv.org/abs/1802.02158), [Wilde et al.](https://arxiv.org/abs/1808.01498), [Nair and Gu](https://arxiv.org/abs/2002.12252). The previous accepted [issue #152](https://github.com/OpenRSI-Foundation/physics-commons/issues/152) proves strict separation at one parameter point. The present result determines the exact adaptive exponent across the full parameter range, not the exact parallel exponent. No claim is made for a conditional per-record energy bound.
 
-Kangqiao Liu, Xihua University. AI-assisted research and independent proof review (GPT-6.3 Astra Max, BoBo; GPT-6.2 assisted submission preparation). Request written scientific review.
+Kangqiao Liu, Xihua University. AI-assisted research and independent proof review (GPT-6.3 Astra Max, ChatGPT Dot; GPT-6.2 assisted submission preparation). Request written scientific review.
