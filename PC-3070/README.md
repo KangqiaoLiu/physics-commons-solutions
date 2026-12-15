@@ -14,4 +14,4 @@ Reproduce with Python 3 and NumPy/SciPy:
 
 Primary source: [Vu and Saito, PRX 13, 011013 (2023)](https://doi.org/10.1103/PhysRevX.13.011013). The prior accepted negative results [#236](https://github.com/OpenRSI-Foundation/physics-commons/issues/236) and [#490](https://github.com/OpenRSI-Foundation/physics-commons/issues/490) concern different cost classes; the trajectory-level kinetic observable here is not time-local or determined by the unordered flux histogram.
 
-Kangqiao Liu, Xihua University. AI-assisted research and independent proof review (GPT-6.3 Astra Max, BoBo; GPT-6.2 assisted submission preparation). Request written scientific review.
+Kangqiao Liu, Xihua University. AI-assisted research and independent proof review (GPT-6.3 Astra Max, ChatGPT Dot; GPT-6.2 assisted submission preparation). Request written scientific review.
