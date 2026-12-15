@@ -1,0 +1,30 @@
+Tue Dec 15 07:22:06 UTC 2026
+definition/auxiliary structurally identical: PC002675.hopping
+definition/auxiliary structurally identical: PC002675.instNonemptyVolumeSite._simp_2
+definition/auxiliary structurally identical: PC002675.disorderLaw
+definition/auxiliary structurally identical: PC002675.VolumeSite
+definition/auxiliary structurally identical: PC002675.domain.eq_1
+definition/auxiliary structurally identical: PC002675.unitUniform._proof_2
+definition/auxiliary structurally identical: PC002675.sum_dirac_univ
+definition/auxiliary structurally identical: PC002675.unitUniform
+definition/auxiliary structurally identical: PC002675.spectralMeasure._simp_1
+definition/auxiliary structurally identical: PC002675.amoebaSpectrum
+definition/auxiliary structurally identical: PC002675.Site
+definition/auxiliary structurally identical: PC002675.instNonemptyVolumeSite._simp_3
+definition/auxiliary structurally identical: PC002675.domain
+definition/auxiliary structurally identical: PC002675.blochCharacteristic
+definition/auxiliary structurally identical: PC002675.instIsProbabilityMeasureDisorderDisorderLaw
+definition/auxiliary structurally identical: PC002675.spectralMeasure._proof_1
+definition/auxiliary structurally identical: PC002675.spectralMeasure
+definition/auxiliary structurally identical: PC002675.unitUniform.eq_1
+definition/auxiliary structurally identical: PC002675.instNonemptyVolumeSite
+definition/auxiliary structurally identical: PC002675.unitUniform._proof_1
+definition/auxiliary structurally identical: PC002675.windingIntegral
+definition/auxiliary structurally identical: PC002675.finiteHamiltonian
+definition/auxiliary structurally identical: PC002675.spectralMeasure._proof_2
+target elaborated constant value exact: rhombus_disorder_amoeba
+definition/auxiliary structurally identical: PC002675.Disorder
+definition/auxiliary structurally identical: PC002675.instIsProbabilityMeasureRealUnitUniform
+original module constants audited: 26; mismatches: 0
+Tue Dec 15 07:22:08 UTC 2026
+exit=0

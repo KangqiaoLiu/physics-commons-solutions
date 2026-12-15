@@ -1,0 +1,5 @@
+independent locked axiom check start=2026-12-15T07:22:36Z
+b14e4070242c3edab92f9986bcdb3a8ada29590a44ab87978826c59db158bc8d  Solution.lean
+'rhombus_disorder_amoeba' depends on axioms: [propext, Classical.choice, Quot.sound]
+independent locked axiom check finish=2026-12-15T07:22:41Z
+exit=0

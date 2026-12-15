@@ -1,0 +1,5 @@
+Tue Dec 15 06:33:34 UTC 2026
+'PC2675Fluctuation.weak_convergence_of_logPotential_ae_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC002675.frozen_exists_fixed_spectral_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tue Dec 15 06:33:38 UTC 2026
+exit=0

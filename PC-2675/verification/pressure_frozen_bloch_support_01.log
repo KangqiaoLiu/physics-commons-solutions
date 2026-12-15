@@ -1,0 +1,4 @@
+Tue Dec 15 06:47:06 UTC 2026
+'PC002675.frozen_amoeba_eq_blochLaw_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tue Dec 15 06:47:10 UTC 2026
+exit=0

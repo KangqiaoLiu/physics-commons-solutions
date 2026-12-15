@@ -1,0 +1,8 @@
+2026-12-15T07:12:30.349279+00:00
+candidate bytes 323777 sha256 11f46683c855bcff83f5131694edf2624f73136de68550c921a534b17341a894
+frozen statement file sha256 8e58831957343b342c1d80a559b42a03c4a3365f4138c051265f6f869ec9b3f7
+exact definition block & theorem-header comparison; Mathlib-only import; static forbidden-token screen: passed
+Exact integer-complex onsite cofactor checks (no symmetry): 336
+Exact parity counts, tile guard bonds, shrinking-domain corner checks: 128 shape/scale combinations
+Independent finite diagnostics of the winding proof's case split: {'actual root at x=0': 3, 'actual root on a segment': 42, 'inside horizontal oval': 879, 'inside vertical oval': 351}
+Diagnostics PASS; not a substitute for either the proof or the official checker.

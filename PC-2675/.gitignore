@@ -1,0 +1,7 @@
+/submission/Solution.lean
+/Challenge.lean
+/.private/
+*.olean
+*.ilean
+.lake/
+__pycache__/

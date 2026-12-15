@@ -1,0 +1,24 @@
+# PC-2675 redacted research trajectory: independent rotation
+
+All times are UTC on 2026-12-15. This is an evidence-backed account of the independent review stage, not a raw chat transcript.
+
+- **Assignment.** The researcher requested independent rotation: the mathematical result should be attacked and written by one reviewer, the official statement faithfully formalized if an exact checker exists, and both the argument and Lean independently audited by a different reviewer before claiming validation. The initial solver, formalization author and independent reviewer were separate agents. There was no instruction to submit externally.
+- **By 07:07:15.** The formalization author had already closed the exact theorem on the original definitions in the multi-file build. The logged axiom list was `propext`, `Classical.choice`, and `Quot.sound`. The author then assembled the mandatory one-file input. The first merge failed at seven private names shared between modules; that candidate was never checked officially.
+- **07:09–07:10.** The author renamed the colliding private symbols in the assembler, without changing the model or theorem. A fresh single-file build and axiom audit passed at 07:10:35. The resulting candidate was transmitted by immutable hash for independent eligibility and fidelity checks.
+- **Before 07:12.** The independent reviewer audited both written proofs and the Lean path through the cofactor, concentration and shape comparisons, then through weak convergence, removal of disorder, and winding/support identification.
+- **07:12:08.** Verbatim definition/header and static checks passed. The reviewer independently reran finite sanity checks for nonsymmetric cofactors, parity-preserving buffered tile geometry and the winding case split. The check script and its actual output are provided.
+- **07:12:30.** The reviewer initiated one local official replay on the locked hash. The original checker, frozen files and pinned Lean cache were unchanged and checksum-verified. To avoid filling the durable disk, a byte-identical helper ran under isolated temporary storage; the original frozen files and cache were read-only. Exact command and output are preserved separately.
+- **07:12:35.** The common build lock logged that the PC-2675 validator entered its execution slot. The result is recorded separately in the verifier logs, not inferred from standalone Lean success.
+
+Restricted benchmark files, unrelated communications and private credentials are omitted. No material was posted and no online recheck was triggered by this review.
+
+
+- **07:14:53Z** First unchanged official replay completed. Comparator accepted 0 of 1 targets in 137 seconds; the rejecting definition was `PC002675.windingIntegral`. The process itself exited normally. No proof acceptance was recorded. Separate elaboration comparison was queued diagnostically, without another official replay.
+
+- **07:17:17.** The independent expanded Lean print established the exact difference: the numeral 2 in the integration endpoint of PC002675.windingIntegral had an implicit instance proof referring to PC2675Averaging.uniformReal._proof_2, because a helper definition elaborated earlier in the merged source. The same argument in the official module refers to PC002675.unitUniform._proof_2. All actual operation and space instances in the compared declaration agreed.
+- **07:18–07:20.** The author put the exact original import and frozen setup/definition text before every helper. The independently compared theorem body and proof helper content are untouched. Standalone compilation and allowed-axiom printing passed. An optional exact-object diagnostic initially failed to locate the Lean executable, then a full-environment import approach exhausted memory. The author switched to inspecting the two compiled declaration arrays directly.
+- **07:21:52.** The independent expanded comparison found all twelve registered definitions and the exact theorem type byte-identical across the compiled challenge and repaired candidate. The author then independently reported a raw-object match for all 26 original constants at 07:22:08.
+- **07:22:41.** Another locked-hash axiom check completed with exactly the three permitted axioms. The only authorized official retry then entered its serializer slot on repaired SHA-256 b14e4070242c3edab92f9986bcdb3a8ada29590a44ab87978826c59db158bc8d (323,691 bytes). The original frozen checker and toolchain were unchanged.
+
+
+- **07:26:53Z** The unchanged official checker returned valid=true, milestone=L4, score=1, accepted the exact target 1/1 (comparator 251 seconds). The verifier emitted no stderr, and both candidate and original checker hashes were unchanged post-run. Both attempts, the diagnosis and the separate scientific and formal checks are retained; no external submission was made.

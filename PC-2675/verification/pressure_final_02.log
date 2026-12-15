@@ -1,0 +1,4 @@
+Tue Dec 15 07:07:08 UTC 2026
+'rhombus_disorder_amoeba_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tue Dec 15 07:07:15 UTC 2026
+exit=0

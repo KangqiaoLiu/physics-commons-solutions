@@ -1,0 +1,10 @@
+Tue Dec 15 07:05:18 UTC 2026
+PC2675ZeroPressure.lean:44:2: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PC2675ZeroPressure.lean:44:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'PC2675Zero.pressure_bloch_local_L1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tue Dec 15 07:06:22 UTC 2026
+exit=0

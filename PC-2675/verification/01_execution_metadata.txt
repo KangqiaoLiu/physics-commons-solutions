@@ -1,0 +1,20 @@
+Execution metadata. Only host-specific workspace and temporary directory paths are anonymized.
+
+enqueued_utc=2026-12-15T07:12:30Z
+command=<WORKSPACE>/pc_lean_rotation_inputs/compile_serial_v2.sh PC2675-official-rotated 2100 <TEMP_STAGING>/pc_lean_rotation_inputs/run_frozen_checker.sh 2675 <WORKSPACE>/pc_lean_2675/private_merged_submission 
+Note: byte-identical helper copy under /tmp relocates temporary verifier output only. Frozen inputs and pinned cache are original/durable and enforced read-only by unchanged sandbox helper.
+Frozen checksums: staged manifest SHA verification succeeded with directory-relative paths.
+11f46683c855bcff83f5131694edf2624f73136de68550c921a534b17341a894  <WORKSPACE>/pc_lean_2675/private_merged_submission/Solution.lean
+01ae7e56a55b53d32ac8ca2df3e078dfe4e4b18a3df158b2d4b8e4cc746592d7  <WORKSPACE>/pc_lean_rotation_inputs/run_frozen_checker.sh
+01ae7e56a55b53d32ac8ca2df3e078dfe4e4b18a3df158b2d4b8e4cc746592d7  <TEMP_STAGING>/pc_lean_rotation_inputs/run_frozen_checker.sh
+b1e83eebc67ef707cc03d6ecec9285bf83b6794e8e0f8e6138e60380f856a893  <TEMP_STAGING>/pc_lean_rotation_inputs/private_official/PC-002675/check.py
+8e58831957343b342c1d80a559b42a03c4a3365f4138c051265f6f869ec9b3f7  <TEMP_STAGING>/pc_lean_rotation_inputs/private_official/PC-002675/lean/Challenge.lean
+1ea5a71f83d7180a8909ef4469ad779435b678f129ccf453ef62b395af88471e  <TEMP_STAGING>/pc_lean_rotation_inputs/private_official/PC-002675/lean/lake-manifest.json
+lean-toolchain=leanprover/lean4:v4.35.0mathlib rev=56a005855ea17e0b0958f73ec801ae140b0a1679
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vdb         20G   19G  191M  99% <WORKSPACE_MOUNT>
+tmpfs           4.9G  8.0K  4.9G   1% /tmp
+completed_utc=2026-12-15T07:14:53Z
+exit=0
+postrun_11f46683c855bcff83f5131694edf2624f73136de68550c921a534b17341a894  <WORKSPACE>/pc_lean_2675/private_merged_submission/Solution.lean
+postrun_b1e83eebc67ef707cc03d6ecec9285bf83b6794e8e0f8e6138e60380f856a893  <TEMP_STAGING>/pc_lean_rotation_inputs/private_official/PC-002675/check.py
