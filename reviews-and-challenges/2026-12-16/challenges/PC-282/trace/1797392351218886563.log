@@ -1,0 +1,37 @@
+UTC 2026-12-16T03:39:11.217639695Z
+COMMAND python3 work/get.py <<'E'
+journal.json https://inspirehep.net/api/literature/3070044
+ar282.html https://arxiv.org/abs/2510.13296
+predecessor.html https://arxiv.org/abs/2406.14078
+multicopy.html https://arxiv.org/abs/2004.01722
+barrett.pdf https://arxiv.org/pdf/1112.2626
+new282.json https://api.github.com/search/issues?q=repo%3AOpenRSI-Foundation%2Fphysics-commons+Svetlichny
+new282b.json https://api.github.com/search/issues?q=repo%3AOpenRSI-Foundation%2Fphysics-commons+%22PC-000282%22
+new282c.json https://api.github.com/search/issues?q=repo%3AOpenRSI-Foundation%2Fphysics-commons+%22genuine+multipartite%22
+E
+for x in ar282 predecessor multicopy;do grep -iE 'doi.org/10|journal-ref|Submitted on' work/$x.html|head -6;done
+python3 - <<'PY'
+import json
+a=json.load(open('work/journal.json'))['metadata']
+for k in ('dois','documents','publication_info'):print(a.get(k))
+PY
+multicopy.html 41839 https://arxiv.org/abs/2004.01722
+barrett.pdf 503332 https://arxiv.org/pdf/1112.2626
+predecessor.html 42537 https://arxiv.org/abs/2406.14078
+ar282.html 40504 https://arxiv.org/abs/2510.13296
+journal.json 23319 https://inspirehep.net/api/literature/3070044
+new282c.json 101 https://api.github.com/search/issues?q=repo%3AOpenRSI-Foundation%2Fphysics-commons+%22genuine+multipartite%22
+new282.json 101 https://api.github.com/search/issues?q=repo%3AOpenRSI-Foundation%2Fphysics-commons+Svetlichny
+new282b.json 101 https://api.github.com/search/issues?q=repo%3AOpenRSI-Foundation%2Fphysics-commons+%22PC-000282%22
+  [Submitted on 15 Oct 2025]</div>
+          <td class="tablecell arxivdoi">              <a href="https://doi.org/10.48550/arXiv.2510.13296"  id="arxiv-doi-link">https://doi.org/10.48550/arXiv.2510.13296</a><div class="button-and-tooltip">
+  [Submitted on 20 Jun 2024 (<a href="https://arxiv.org/abs/2406.14078v1">v1</a>), last revised 20 Sep 2024 (this version, v3)]</div>
+          <td class="tablecell arxivdoi">              <a href="https://doi.org/10.48550/arXiv.2406.14078"  id="arxiv-doi-link">https://doi.org/10.48550/arXiv.2406.14078</a><div class="button-and-tooltip">
+          <td class="tablecell doi"><a href="https://doi.org/10.1088/1367-2630/ad7753" data-doi="10.1088/1367-2630/ad7753" class="link-https link-external" rel="external noopener nofollow">https://doi.org/10.1088/1367-2630/ad7753</a>
+  [Submitted on 3 Apr 2020 (<a href="https://arxiv.org/abs/2004.01722v1">v1</a>), last revised 19 Feb 2021 (this version, v4)]</div>
+          <td class="tablecell arxivdoi">              <a href="https://doi.org/10.48550/arXiv.2004.01722"  id="arxiv-doi-link">https://doi.org/10.48550/arXiv.2004.01722</a><div class="button-and-tooltip">
+          <td class="tablecell doi"><a href="https://doi.org/10.1103/PhysRevLett.126.040501" data-doi="10.1103/PhysRevLett.126.040501" class="link-https link-external" rel="external noopener nofollow">https://doi.org/10.1103/PhysRevLett.126.040501</a>
+[{'value': '10.1088/1367-2630/ae6e96', 'source': 'IOP'}]
+[{'key': 'e53b12c3fdf65717832a51b64257f448', 'url': 'https://inspirehep.net/files/e53b12c3fdf65717832a51b64257f448', 'source': 'IOP', 'filename': 'document', 'fulltext': True}]
+[{'year': 2026, 'artid': '064504', 'journal_issue': '6', 'journal_title': 'New J.Phys.', 'journal_record': {'$ref': 'https://inspirehep.net/api/journals/1212465'}, 'journal_volume': '28'}]
+exit 0 UTC 2026-12-16T03:39:17.719488021Z

@@ -1,0 +1,2 @@
+# Independent exact reproduction
+Run `python3 reproduce.py` after installing the requirements. SciPy/HiGHS is used only to pick a candidate support. SymPy solves exactly on that support; the script verifies positivity, normalization and every probability by rational arithmetic. The accompanying log gives the actual 45-term rational certificate from the run. Platform-dependent LP support selection need not return the same support. The independent 13-row certificate in the parent evidence directory does not require SciPy or SymPy.

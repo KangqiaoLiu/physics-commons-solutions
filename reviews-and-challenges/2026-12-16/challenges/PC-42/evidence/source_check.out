@@ -1,0 +1,10 @@
+#156 e7fc722179e22c7c8e09c6cf79661a90d0847c5ccf7738e9faa83089f6b90e17 PASS
+18 structure LorentzMetric
+41 def DiffeomorphEquivalent
+58 def HasAsymptoticallyFlatEnd
+97 def Rich
+#717 13eb2ad3b76992999495fbacf62f0efd0cffdfbb273c4a7988684b994e69a43d PASS
+19 structure LorentzMetric
+41 def DiffeomorphEquivalent
+58 def HasAsymptoticallyFlatEnd
+96 def Rich

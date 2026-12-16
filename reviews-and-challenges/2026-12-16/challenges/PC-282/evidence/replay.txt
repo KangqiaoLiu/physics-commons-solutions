@@ -1,0 +1,3 @@
+PASS: 13 positive row weights sum to 1, each symmetrized over 6 permutations.
+PASS: all 64 rational Born probabilities, 8 normalizations and nonsignalling marginals.
+PASS: all five penalties vanish; H = 9216/11259625 > 0.

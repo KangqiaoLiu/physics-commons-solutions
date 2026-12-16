@@ -1,0 +1,28 @@
+{
+  "catalogue": "Physics Commons, Founding Collection",
+  "source": "https://openrsi.foundation/openrsi-physics/data/commons_founding.json",
+  "licence": "Statement © Physics Commons CC BY 4.0; unchanged fields extracted, not the whole record. See https://github.com/OpenRSI-Foundation/physics-commons#license and https://creativecommons.org/licenses/by/4.0/",
+  "retrieved_utc": "2026-12-16",
+  "source_sha256": "ce5c0fc28f060c0ae01a6046f3949e444d0a174fa2c595e1e68a49c8590482b7",
+  "record": {
+    "id": "PC-000042",
+    "no": 42,
+    "title": "Borel completeness obstruction for asymptotically flat general relativity",
+    "statement": "Let Ein(R^4) denote the Polish space of smooth four-dimensional Lorentzian spacetimes on R^4 endowed with the C^infty compact-open topology of smooth convergence on compact sets, modulo smooth diffeomorphism equivalence g ~_diff g_tilde. Following Panagiotopoulos, Sparling, and Christodoulou (PRL 131, 171402), a subcollection S of Ein(R^4) is rich if there exists a generically ergodic continuous action of a Polish group G on a Polish space X (admitting a dense orbit while every orbit is meager) together with a Borel map r: X -> S satisfying x ~_G y if and only if r(x) ~_diff r(y), which implies that S admits no complete Borel-definable Polish-valued observable. For a standard precise class AF of smooth asymptotically flat spacetimes on R^4—and in particular for its vacuum subcollection AF_vac satisfying Ric(g) = 0—determine whether AF (and AF_vac) is rich.",
+    "still_open": "Let Ein(R^4) denote the Polish space of smooth four-dimensional Lorentzian spacetimes on R^4 endowed with the C^infty compact-open topology of smooth convergence on compact sets, modulo smooth diffeomorphism equivalence g ~_diff g_tilde.",
+    "sources": [
+      {
+        "venue": "Physical Review Letters 131, 171402",
+        "year": 2023,
+        "url": "https://arxiv.org:443/pdf/2305.04818",
+        "role": "posed"
+      },
+      {
+        "venue": "Physical Review Letters 131, 171402",
+        "year": 2023,
+        "url": "https://arxiv.org:443/pdf/2305.04818",
+        "role": "progress"
+      }
+    ]
+  }
+}

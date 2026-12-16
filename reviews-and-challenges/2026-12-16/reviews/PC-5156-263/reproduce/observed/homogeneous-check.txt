@@ -1,0 +1,11 @@
+Moderate-angle spectral, branch, and edge checks (delta=0.07)
+N=4: max multiplicity=4, largest lift entry across blocks=5.6909, exponent error=6.08e-15, telescope error=8.88e-15, oriented edge=0.990215996
+N=5: max multiplicity=10, largest lift entry across blocks=12.4896, exponent error=1.51e-14, telescope error=1.07e-14, oriented edge=0.941751376
+N=6: max multiplicity=15, largest lift entry across blocks=18.6153, exponent error=2.10e-14, telescope error=7.11e-15, oriented edge=0.857552208
+Declared-support commutator and remainder checks
+Remainder/bound=0.993424369, double commutator/support bound=0.148281468
+110-digit pulse replay at the specified tiny splitting (x=3.35)
+N=4: pulses=13/25, max angle/rho=0.2500, delta=1.352E-20, max component error/delta=7.40E-91
+N=5: pulses=25/25, max angle/rho=0.3536, delta=3.820E-22, max component error/delta=7.85E-89
+N=6: pulses=41/125, max angle/rho=0.1768, delta=1.522E-52, max component error/delta=2.63E-58
+All finite homogeneous-drive checks passed.

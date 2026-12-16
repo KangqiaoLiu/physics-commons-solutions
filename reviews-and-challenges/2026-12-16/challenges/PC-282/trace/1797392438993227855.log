@@ -1,0 +1,38 @@
+UTC 2026-12-16T03:40:38.991692013Z
+COMMAND python3 work/get.py <<'E'
+pinned_found.json https://raw.githubusercontent.com/OpenRSI-Foundation/openrsi-physics/0b07f11fc0d78fce32d67dea256a6d49658694c4/data/commons_founding.json
+pinned_form.yaml https://raw.githubusercontent.com/OpenRSI-Foundation/physics-commons/1d57f0e9e52db8a1cb2ae6cc54278648494e7315/.github/ISSUE_TEMPLATE/challenge-problem.yml
+pinned_contrib.md https://raw.githubusercontent.com/OpenRSI-Foundation/physics-commons/1d57f0e9e52db8a1cb2ae6cc54278648494e7315/CONTRIBUTING.md
+pinned_join.txt https://raw.githubusercontent.com/OpenRSI-Foundation/openrsi-physics/0b07f11fc0d78fce32d67dea256a6d49658694c4/join.txt
+barrett.html https://arxiv.org/abs/1112.2626
+gisin.html https://arxiv.org/abs/quant-ph/0702021
+yuoh.html https://arxiv.org/abs/1306.5330
+ghz.html https://arxiv.org/abs/0812.3695
+ghz.pdf https://arxiv.org/pdf/0812.3695
+E
+sha256sum work/{pinned*,.github_challenge-problem.yml,join.txt,CONTRIBUTING.md,commons_founding.json}
+for x in barrett gisin yuoh ghz;do grep -m2 -E "Submitted on|data-doi=" work/$x.html|cut -c1-195;done
+barrett.html 43057 https://arxiv.org/abs/1112.2626
+gisin.html 38030 https://arxiv.org/abs/quant-ph/0702021
+ghz.html 41592 https://arxiv.org/abs/0812.3695
+yuoh.html 38708 https://arxiv.org/abs/1306.5330
+pinned_form.yaml 6437 https://raw.githubusercontent.com/OpenRSI-Foundation/physics-commons/1d57f0e9e52db8a1cb2ae6cc54278648494e7315/.github/ISSUE_TEMPLATE/challenge-problem.yml
+pinned_join.txt 24705 https://raw.githubusercontent.com/OpenRSI-Foundation/openrsi-physics/0b07f11fc0d78fce32d67dea256a6d49658694c4/join.txt
+pinned_contrib.md 5427 https://raw.githubusercontent.com/OpenRSI-Foundation/physics-commons/1d57f0e9e52db8a1cb2ae6cc54278648494e7315/CONTRIBUTING.md
+pinned_found.json 9133101 https://raw.githubusercontent.com/OpenRSI-Foundation/openrsi-physics/0b07f11fc0d78fce32d67dea256a6d49658694c4/data/commons_founding.json
+ghz.pdf 180095 https://arxiv.org/pdf/0812.3695
+76e1fc4c29ab29712fc8c215810840381e8f310f22d3f01b7fed4f73557ab9cb  work/pinned_contrib.md
+8e27c1cd30ad3b36cce04323e84f926a2a53b3462357d0126860983dcfd95496  work/pinned_form.yaml
+ce5c0fc28f060c0ae01a6046f3949e444d0a174fa2c595e1e68a49c8590482b7  work/pinned_found.json
+ed681fe80a58cee2f819a2b85ae0b1a048eb6614f382230bf1ba68400e5410f6  work/pinned_join.txt
+8e27c1cd30ad3b36cce04323e84f926a2a53b3462357d0126860983dcfd95496  work/.github_challenge-problem.yml
+ed681fe80a58cee2f819a2b85ae0b1a048eb6614f382230bf1ba68400e5410f6  work/join.txt
+76e1fc4c29ab29712fc8c215810840381e8f310f22d3f01b7fed4f73557ab9cb  work/CONTRIBUTING.md
+ce5c0fc28f060c0ae01a6046f3949e444d0a174fa2c595e1e68a49c8590482b7  work/commons_founding.json
+  [Submitted on 12 Dec 2011 (<a href="https://arxiv.org/abs/1112.2626v1">v1</a>), last revised 13 May 2013 (this version, v2)]</div>
+          <td class="tablecell doi"><a href="https://doi.org/10.1103/PhysRevA.88.014102" data-doi="10.1103/PhysRevA.88.014102" class="link-https link-external" rel="external noopener nofollow">ht
+  [Submitted on 2 Feb 2007 (<a href="https://arxiv.org/abs/quant-ph/0702021v1">v1</a>), last revised 13 May 2007 (this version, v2)]</div>
+  [Submitted on 22 Jun 2013]</div>
+  [Submitted on 19 Dec 2008 (<a href="https://arxiv.org/abs/0812.3695v1">v1</a>), last revised 2 Jul 2009 (this version, v2)]</div>
+          <td class="tablecell doi"><a href="https://doi.org/10.1103/PhysRevLett.102.250404" data-doi="10.1103/PhysRevLett.102.250404" class="link-https link-external" rel="external noopener nofo
+exit 0 UTC 2026-12-16T03:40:49.659746953Z

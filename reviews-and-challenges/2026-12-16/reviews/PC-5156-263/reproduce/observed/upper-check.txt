@@ -1,0 +1,9 @@
+NumPy 2.3.5, SciPy 1.17.0
+Disconnected monomials checked: 16
+Largest disconnected coefficient norm: 1.3365e-18
+Degree-four series residual at z=0.01: 1.6779e-15
+Interacting endpoint and small-action cases checked: 8
+Smallest angular clearance divided by q: 1.937959
+Largest propagator error divided by q R^-M: 0.933541
+Largest logarithm error divided by R^-M: 0.000209873
+The all-up state has eigenvalue -1 in the on-site endpoint case.

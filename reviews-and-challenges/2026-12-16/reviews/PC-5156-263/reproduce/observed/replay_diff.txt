@@ -1,0 +1,30 @@
+Python 3.12.16
+obstruction: exit 0
+pulses: exit 0
+homogeneous: exit 0
+--- reference
++++ rerun
+@@ -1,7 +1,7 @@
+ Moderate-angle spectral, branch, and edge checks (delta=0.07)
+-N=4: max multiplicity=4, largest lift entry across blocks=5.6909, exponent error=1.27e-14, telescope error=8.88e-15, oriented edge=0.990215996
+-N=5: max multiplicity=10, largest lift entry across blocks=12.4896, exponent error=1.15e-14, telescope error=7.11e-15, oriented edge=0.941751376
+-N=6: max multiplicity=15, largest lift entry across blocks=18.6153, exponent error=2.47e-14, telescope error=7.11e-15, oriented edge=0.857552208
++N=4: max multiplicity=4, largest lift entry across blocks=5.6909, exponent error=6.08e-15, telescope error=8.88e-15, oriented edge=0.990215996
++N=5: max multiplicity=10, largest lift entry across blocks=12.4896, exponent error=1.51e-14, telescope error=1.07e-14, oriented edge=0.941751376
++N=6: max multiplicity=15, largest lift entry across blocks=18.6153, exponent error=2.10e-14, telescope error=7.11e-15, oriented edge=0.857552208
+ Declared-support commutator and remainder checks
+ Remainder/bound=0.993424369, double commutator/support bound=0.148281468
+ 110-digit pulse replay at the specified tiny splitting (x=3.35)
+upper: exit 0
+--- reference
++++ rerun
+@@ -1,7 +1,7 @@
+-NumPy 1.23.1, SciPy 1.11.2
++NumPy 2.3.5, SciPy 1.17.0
+ Disconnected monomials checked: 16
+ Largest disconnected coefficient norm: 1.3365e-18
+-Degree-four series residual at z=0.01: 1.7349e-15
++Degree-four series residual at z=0.01: 1.6779e-15
+ Interacting endpoint and small-action cases checked: 8
+ Smallest angular clearance divided by q: 1.937959
+ Largest propagator error divided by q R^-M: 0.933541

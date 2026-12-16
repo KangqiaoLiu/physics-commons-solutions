@@ -1,0 +1,4 @@
+covered 729 prefixes with 21 representatives
+suffix bounds proved, expanded 34668223, rejected violations 0
+prefix search, expanded 465407685, retained leaves 567
+maximum 112271808

@@ -1,0 +1,3 @@
+Bob labels, directed vectors, unoriented axes: 1260 1122 1101
+Exact column/vector equalities verified: 108
+Witness score with a single Bob response per unoriented axis: 112271808

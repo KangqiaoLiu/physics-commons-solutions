@@ -1,0 +1,93 @@
+UTC | Selected actual command and output excerpts.
+
+2026-12-16T03:32:28Z
+curl -fsSL 'https://arxiv.org/pdf/2305.04818' -o cache/2305.04818.pdf &
+for n in 156 717; do
+ curl -fsSL "https://api.github.com/repos/OpenRSI-Foundation/physics-commons/issues/$n" -o cache/i$n.json &
+ curl -fsSL "https://api.github.com/repos/OpenRSI-Foundation/physics-commons/issues/$n/comments" -o cache/c$n.json &
+done
+curl -fsSL 'https://raw.githubusercontent.com/JHollenb/physics-commons-results/ab33d6b0a65c10db17970bd16b1ce5935db49158/PC-42/submission/Solution.lean' -o cache/717.lean &
+curl -G -fsSL 'https://api.github.com/search/issues' --data-urlencode 'q=repo:OpenRSI-Foundation/physics-commons "PC-42" in:title,body,comments' -o cache/search42.json &
+wait; ls -lh cache
+ccurulr:l (:2 2()2 2T)h e Trheeq ureesqtueeds UtReLd  rUeRtLu rrneetdu renrerdo re:r r4o0r3:
+ 403
+
+[... omitted ...]
+
+[... omitted ...]
+2026-12-16T03:39:25Z
+cat > PC-42/evidence/geometry.py <<'PY'
+"""Check the coordinate formulas symbolically; the global argument is in ANALYSIS.md."""
+import sympy as s
+
+print("SymPy", s.__version__)
+t, b, z = s.symbols("t b z", real=True)
+T = t - s.log(1 + z*s.exp(t-b))
+u = z*s.exp(t-b)
+assert s.simplify(T.diff(t) - 1/(1+u)) == 0
+assert s.simplify(T.diff(b) - u/(1+u)) == 0
+# At z=1, exp(T-b) = exp(t-b)/(1+exp(t-b)) lies in (0,1).
+a = s.symbols("a", positive=True)
+y = a/(1+a)
+assert s.cancel(y/(1-y) - a) == 0
+print("PASS: time and boundary derivatives; inverse in exponential coordinates")
+# Formal spatial gradient of b; the check is valid for every smooth b.
+grad = s.Matrix(1,3,s.symbols("p1:4"))
+w = s.symbols("w", nonnegative=True)    # w = z exp(t-b)
+J = s.eye(4)
+J[0,0], J[0,1:] = 1/(1+w), w/(1+w)*grad
+Q = s.eye(4)
+Q[0,0], Q[0,1:] = 1+w, -w*grad
+eta = s.diag(-1,1,1,1)
+g = J.T*eta*J
+assert (J*Q-s.eye(4)).applyfunc(s.cancel) == s.zeros(4)
+assert s.cancel(g.det(method="domain-ge") + 1/(1+w)**2) == 0
+assert (Q.T*g*Q-eta).applyfunc(s.cancel) == s.zeros(4)
+assert g.subs(w,0) == eta
+print("PASS: det g = -1/(1+w)^2; inverse-chart pullback and w=0 give Minkowski")
+PY
+cat > PC-42/evidence/source_check.py <<'PY'
+"""Check byte identity of the two public Lean sources. Never import or execute them."""
+from hashlib import sha256
+from pathlib import Path
+from sys import argv
+from urllib.request import urlopen
+
+sources = [
+ ("156", "youn34756-ship-it/PC-42/160ca14faa09bd5b934fdab8b155b1d8561168d7",
+  "e7fc722179e22c7c8e09c6cf79661a90d0847c5ccf7738e9faa83089f6b90e17"),
+ ("717", "JHollenb/physics-commons-results/ab33d6b0a65c10db17970bd16b1ce5935db49158/PC-42",
+  "13eb2ad3b76992999495fbacf62f0efd0cffdfbb273c4a7988684b994e69a43d")]
+if len(argv)>2:
+    raise SystemExit("usage: source_check.py [existing_source_directory]")
+for n, loc, expected in sources:
+    if len(argv)==2:
+        data = (Path(argv[1])/(n+".lean")).read_bytes()
+    else:
+        url = "https://raw.githubusercontent.com/"+loc+"/submission/Solution.lean"
+        with urlopen(url,timeout=40) as response:
+            data = response.read()
+    digest = sha256(data).hexdigest()
+    if digest != expected:
+        raise SystemExit("Source digest differs for #"+n)
+    print("#"+n,digest,"PASS")
+    lines=data.decode().splitlines()
+    for k in ("structure LorentzMetric","def DiffeomorphEquivalent","def HasAsymptoticallyFlatEnd","def Rich"):
+        print(next(i for i,l in enumerate(lines,1) if l.startswith(k)),k)
+PY
+python3 PC-42/evidence/geometry.py | tee PC-42/evidence/geometry.out
+python3 PC-42/evidence/source_check.py cache | tee PC-42/evidence/source_check.out
+SymPy 1.14.0
+PASS: time and boundary derivatives; inverse in exponential coordinates
+PASS: det g = -1/(1+w)^2; inverse-chart pullback and w=0 give Minkowski
+#156 e7fc722179e22c7c8e09c6cf79661a90d0847c5ccf7738e9faa83089f6b90e17 PASS
+18 structure LorentzMetric
+41 def DiffeomorphEquivalent
+58 def HasAsymptoticallyFlatEnd
+97 def Rich
+#717 13eb2ad3b76992999495fbacf62f0efd0cffdfbb273c4a7988684b994e69a43d PASS
+19 structure LorentzMetric
+41 def DiffeomorphEquivalent
+58 def HasAsymptoticallyFlatEnd
+96 def Rich
+exit:0

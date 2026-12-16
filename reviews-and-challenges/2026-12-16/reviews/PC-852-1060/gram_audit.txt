@@ -1,0 +1,7 @@
+certificate SHA256: 96c52e330ebfa9c053aad4969ffba717e5f2de522d42ca4ccd662ebdff27c998
+witness 112271808
+signed automorphisms recovered: 120 prefix orbits: 21 sizes: [1, 12, 12, 12, 12, 20, 20, 20, 20, 30, 30, 30, 30, 60, 60, 60, 60, 60, 60, 60, 60]
+supplied with negation equals Gram reconstruction: True
+Q*10^15 global floor: 180002420851136069977632
+eta upper, 36-places floor, plus one ulp is strict: 623723878096339536134424471504116774
+PASS

@@ -1,0 +1,50 @@
+{
+  "id": "PC-005156",
+  "title": "Sublinear frequency scaling for a quasi-local exact Floquet logarithm",
+  "statement": "On $N$ sites of fixed finite dimension, let $H(t)=\\sum_{|X|\\le k}h_X(t)$ have period $T$, with fixed $k$ and $\\sup_{i,t}\\sum_{X\\ni i}\\|h_X(t)\\|\\le J$ independent of $N$. Let $U(T)$ be its exact time-ordered one-period propagator and use $\\omega=1/T$. Known bounds guarantee convergence of the Magnus logarithm at sufficiently large $\\omega/(JN)$ and control a truncated propagator at $\\omega$ of order $J\\log N$ for extensive driving. Is there a function $f(N)=o(N)$ and constants $C,\\kappa>0$, uniform for this class, such that each drive with $\\omega\\ge J f(N)$ admits a Hermitian $K$ with $e^{-iTK}=U(T)$ and a decomposition $K=\\sum_X K_X$ satisfying $\\sup_i\\sum_{X\\ni i}e^{\\kappa |X|}\\|K_X\\|\\le C J$? A positive result should specify a valid logarithm branch. A negative result should show an obstruction to a uniform sublinear threshold. The norm measures decay with the number of sites in a term.",
+  "sources": [
+    {
+      "title": "Floquet-Magnus Theory and Generic Transient Dynamics in Periodically Driven Many-Body Quantum Systems",
+      "venue": "Annals of Physics (2016), pp. 96-124",
+      "year": 2015,
+      "url": "https://arxiv.org/abs/1508.05797",
+      "role": "posed"
+    },
+    {
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2210.13444",
+      "role": "progress"
+    },
+    {
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2410.07029",
+      "role": "progress"
+    },
+    {
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2607.16515",
+      "role": "progress"
+    }
+  ],
+  "checker_scope": "Existence of a uniformly bounded support-size-weighted exact Hermitian logarithm at a sublinear frequency threshold for all drives in the stated class.",
+  "community_solutions": [
+    {
+      "issue": 263,
+      "problem": "PC-5156",
+      "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/263",
+      "result": "For every $N\\ge2$ and $NJT>\\pi$, smooth nearest-neighbor qubit drives can force every exact Hermitian Floquet logarithm to have unweighted per-site interaction norm at least $(\\pi-b_{\\max})/T$, with $b_{\\max}<3\\pi/(2N)$. This rules out a uniform sublinear threshold for every fixed body bound $k\\ge2$. For $NJT\\le\\pi$, the companion proof gives a uniform support-size-weighted bound at fixed $k$, making the sharp worst-case threshold $\\omega=JN/\\pi$ for $\\omega=1/T$, or $\\Omega=2NJ$ for $\\Omega=2\\pi/T$.",
+      "status": "Machine-verified",
+      "contributors": [
+        {
+          "name": "Qiwei Zhang",
+          "affiliation": "Independent researcher"
+        }
+      ],
+      "grade": "A",
+      "date": "2026-12-06",
+      "materials": "https://huggingface.co/datasets/OpenPhysics-Bench/physics-commons-contributions/tree/main/solutions/PC-005156/i263",
+      "materials_original": "https://github.com/wildfew/pc5156-floquet/tree/6f8d0c160cb65bc40c02903edf6c07f179f66dcd",
+      "made_with": "GPT-6.2 Sol via Codex"
+    }
+  ]
+}

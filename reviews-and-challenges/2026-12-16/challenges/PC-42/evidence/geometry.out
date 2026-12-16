@@ -1,0 +1,3 @@
+SymPy 1.14.0
+PASS: time and boundary derivatives; inverse in exponential coordinates
+PASS: det g = -1/(1+w)^2; inverse-chart pullback and w=0 give Minkowski
