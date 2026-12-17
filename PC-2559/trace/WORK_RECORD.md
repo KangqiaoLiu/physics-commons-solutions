@@ -1,0 +1,13 @@
+# Retained research record (UTC+08:00)
+
+This redacted record is derived from the retained contemporaneous work notes and reviews. It is not a native session export and does not purport to reconstruct missing tool calls. No A-grade, published-record improvement, or full-solution claim is made.
+
+- 2026-12-16 23:30: Read the two source papers and checked the catalogue and same-problem issues. Separated the equilibrium and driven calculations. Established a harmonic reference by comparing two numerical solution routes.
+- 2026-12-17 00:46: Derived a stationary power bound from entropy balance and the right-end momentum flip; recorded that it assumes terminal moment control and cannot establish the limiting work.
+- 02:04–02:10: Independent GPT-6.3 Astra Max work developed the equilibrium coefficient and driven-boundary arguments. A generator-core proof was added so local stationary equations could be used with the equilibrium resolvent. A quartic current test and its sign sectors were then checked symbolically, producing a temperature-uniform lower bound for the bulk conductivity.
+- 02:12–02:16: The equilibrium calculation isolated the harmonic trial and the static variance expansion; a uniform quadratic error bound separated the linear coefficient from the dynamical correction. The exact harmonic comparison and polynomial identities were replayed.
+- 05:00: A clean extraction replayed all three baseline scripts. Rechecked odd/even periodic volume conventions and that the bulk thermodynamic limit is taken before integrating the current correlation.
+- 08:35–08:39: Independently checked the finite-size motion and entropy arguments, including the controlled endpoint jets and the canonical reference entropy balance. This was a proof audit, not a machine-checker pass.
+- 09:22–09:47: The boundary work was reduced to signed first response on growing endpoint prefixes. The one-site corrector addressed the large-energy tail; a remote flip estimate and temperature labels were used to justify the conditional resolvent limit. The derivative of a compact cylinder exposes the exterior bond force; the proof adds an exterior guard rather than assuming a higher driven moment.
+- 10:05–10:18: A Gemini independent review cross-checked the endpoint cutoff calculation and investigated a fixed-wall bulk trial. Harmonic replay supported the trial but did not establish wall cancellation for the quartic chain.
+- 11:12–11:23: Proved the weighted wall estimate using momentum parity and checked the ordinary-cost limit for the modified buffered ramps. The independent check kept the kinetic-source restriction explicit. The identification with the unconstrained Green–Kubo value was not obtained.

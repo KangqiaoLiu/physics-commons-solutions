@@ -1,0 +1,6 @@
+Exact current gauge, Liouville centering, flip parity, and degree checks: N = 5
+Exact current gauge, Liouville centering, flip parity, and degree checks: N = 6
+Exact cyclic matching, harmonic conservation, periodization, and Wick checks: 32
+D(0+): rho/(4*gamma)
+D'(0+): 3*rho**2/(gamma*(rho + 1)**2)
+k=1/2, gamma=1: [1/8, 1/3]

@@ -1,0 +1,3 @@
+no checking program for this problem
+Physics Commons catalogue PC-002559: verification=expert.
+See verification/*.log for auxiliary script results, not official verdicts.

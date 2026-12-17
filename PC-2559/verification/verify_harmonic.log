@@ -1,0 +1,14 @@
+13932 cases; minimum bound slack 1.01613672e-16; largest scaled disagreement of spectral and continued-fraction routes 3.20183675e-14.
+gamma=0.03 omega=     50 scaled=0.0600960576, expected limit=0.0600000000
+gamma=0.03 omega=    100 scaled=0.0600239874, expected limit=0.0600000000
+gamma=0.03 omega=    500 scaled=0.0600009592, expected limit=0.0600000000
+gamma=0.03 omega=   2500 scaled=0.0600000384, expected limit=0.0600000000
+gamma=0.35 omega=     50 scaled=0.7009840696, expected limit=0.7000000000
+gamma=0.35 omega=    100 scaled=0.7002457793, expected limit=0.7000000000
+gamma=0.35 omega=    500 scaled=0.7000098281, expected limit=0.7000000000
+gamma=0.35 omega=   2500 scaled=0.7000003931, expected limit=0.7000000000
+gamma=2.00 omega=     50 scaled=3.9808910707, expected limit=4.0000000000
+gamma=2.00 omega=    100 scaled=3.9952057130, expected limit=4.0000000000
+gamma=2.00 omega=    500 scaled=3.9998080092, expected limit=4.0000000000
+gamma=2.00 omega=   2500 scaled=3.9999923200, expected limit=4.0000000000
+PASS: finite harmonic baseline and Abel inequalities; no quartic stationary calculation.
