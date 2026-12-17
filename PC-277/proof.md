@@ -241,13 +241,13 @@ $$
  E_k=\frac{(1+\theta)y^k-Q_k}{\theta}
   -\frac{(k+1)(k+2)}2 Q_k+\frac{k(k+1)}2Q_{k-1}\quad(k\ge1).
 $$
-The beta integrals for $e_h$ and the cosecant expansion in TB Appendix J give
+The beta integrals for $e_h$ and the cosecant expansion in TB Appendix C, Eq. (C1), give
 $$
  |q_h-f(\theta,y)|\le\varepsilon,\qquad
  f(\theta,y)=10^{-12}\sum_{a=1}^{10}c_a E_{2a-1},
  \qquad \varepsilon=\frac9{40000},
 $$
-with the integer coefficients of TB Table J.1,
+where the ten scaled coefficients $10^{-12}c_a$ are the rational approximations used in this proof, with
 $$
 \begin{aligned}
 (c_1,\ldots,c_5)&=(261799387799,75362478042,19606915981,4954856459,1242203718),\\
